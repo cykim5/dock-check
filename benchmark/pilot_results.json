@@ -1,0 +1,175 @@
+{
+  "settings": {
+    "n": 200,
+    "size": 24.0,
+    "exhaustiveness": 8,
+    "seed": 42,
+    "scoring": "vina",
+    "tolerance": 6
+  },
+  "minutes": 96.5,
+  "pairs": [
+    {
+      "accession": "O67135",
+      "apo": "1C3P",
+      "holo": "1C3R",
+      "ligand": "TSN",
+      "ligand_heavy": 22,
+      "occlusion_apo": {
+        "verdict": "side-chain",
+        "clashing_atoms": 7,
+        "ligand_atoms": 22,
+        "backbone_clashes": 0,
+        "worst_overlap": 2.66,
+        "worst_contact": 0.24
+      },
+      "occlusion_holo": {
+        "verdict": "clear",
+        "clashing_atoms": 0,
+        "ligand_atoms": 22,
+        "backbone_clashes": 0,
+        "worst_overlap": 0.0,
+        "worst_contact": 2.318
+      },
+      "native_heavy_prepared": 22,
+      "decoys": {
+        "window": [
+          16,
+          28
+        ],
+        "prepared": 200,
+        "failed": 2
+      },
+      "prep_holo": {
+        "residues_near_site": 11,
+        "lost_near_site": []
+      },
+      "pct_holo": 39.39393939393939,
+      "score_holo": -7.453,
+      "rho_holo": -0.34849948710223083,
+      "decoy_median_holo": -7.734999999999999,
+      "n_decoys_holo": 198,
+      "minutes_holo": 10.3,
+      "prep_apo": {
+        "residues_near_site": 13,
+        "lost_near_site": []
+      },
+      "pct_apo": 54.04040404040404,
+      "score_apo": -7.561,
+      "rho_apo": -0.3180625137546668,
+      "decoy_median_apo": -7.4190000000000005,
+      "n_decoys_apo": 198,
+      "minutes_apo": 10.3,
+      "drop": -14.64646464646465,
+      "ran": true
+    },
+    {
+      "accession": "O85465",
+      "apo": "1A3H",
+      "holo": "1H2J",
+      "ligand": "DCB",
+      "ligand_heavy": 35,
+      "occlusion_apo": {
+        "verdict": "side-chain",
+        "clashing_atoms": 2,
+        "ligand_atoms": 35,
+        "backbone_clashes": 0,
+        "worst_overlap": 0.49,
+        "worst_contact": 2.23
+      },
+      "occlusion_holo": {
+        "verdict": "clear",
+        "clashing_atoms": 0,
+        "ligand_atoms": 35,
+        "backbone_clashes": 0,
+        "worst_overlap": 0.0,
+        "worst_contact": 2.559
+      },
+      "native_heavy_prepared": 35,
+      "decoys": {
+        "window": [
+          29,
+          41
+        ],
+        "prepared": 200,
+        "failed": 0
+      },
+      "prep_holo": {
+        "residues_near_site": 17,
+        "lost_near_site": []
+      },
+      "pct_holo": 55.778894472361806,
+      "score_holo": -7.89,
+      "rho_holo": -0.0737234692121408,
+      "decoy_median_holo": -7.747,
+      "n_decoys_holo": 199,
+      "minutes_holo": 26.3,
+      "prep_apo": {
+        "residues_near_site": 17,
+        "lost_near_site": []
+      },
+      "pct_apo": 30.65326633165829,
+      "score_apo": -7.532,
+      "rho_apo": -0.06353136442980907,
+      "decoy_median_apo": -8.034,
+      "n_decoys_apo": 199,
+      "minutes_apo": 26.1,
+      "drop": 25.125628140703515,
+      "ran": true
+    },
+    {
+      "accession": "O92956",
+      "apo": "1ASV",
+      "holo": "1A5V",
+      "ligand": "Y3",
+      "ligand_heavy": 23,
+      "occlusion_apo": {
+        "verdict": "clear",
+        "clashing_atoms": 0,
+        "ligand_atoms": 23,
+        "backbone_clashes": 0,
+        "worst_overlap": 0.0,
+        "worst_contact": 2.587
+      },
+      "occlusion_holo": {
+        "verdict": "clear",
+        "clashing_atoms": 0,
+        "ligand_atoms": 23,
+        "backbone_clashes": 0,
+        "worst_overlap": 0.0,
+        "worst_contact": 2.813
+      },
+      "native_heavy_prepared": 23,
+      "decoys": {
+        "window": [
+          17,
+          29
+        ],
+        "prepared": 200,
+        "failed": 0
+      },
+      "prep_holo": {
+        "residues_near_site": 5,
+        "lost_near_site": []
+      },
+      "pct_holo": 59.5959595959596,
+      "score_holo": -5.165,
+      "rho_holo": -0.46246224069973896,
+      "decoy_median_holo": -5.022,
+      "n_decoys_holo": 198,
+      "minutes_holo": 11.3,
+      "prep_apo": {
+        "residues_near_site": 6,
+        "lost_near_site": []
+      },
+      "pct_apo": 69.1919191919192,
+      "score_apo": -5.437,
+      "rho_apo": -0.49503381270586605,
+      "decoy_median_apo": -5.0329999999999995,
+      "n_decoys_apo": 198,
+      "minutes_apo": 11.0,
+      "drop": -9.595959595959599,
+      "ran": true
+    }
+  ]
+}
