@@ -110,3 +110,24 @@ Two things follow, neither of them applied yet.
 1. The measurement noise has not been quantified. Until the same receptor is docked twice under different seeds, there is no way to say whether a 15 point swing is a result or a reroll.
 2. Any rule added to exclude dead controls must not be derived from the docking itself. Selecting pairs on a high `pct_holo` and then measuring `pct_holo - pct_apo` would manufacture positive drops out of regression to the mean. An independent criterion, such as measured affinity or how far the ligand is buried, does not have that problem.
 
+## Reseeding check, 2026-12-02
+
+O92956, the pair whose apo site measured clear. Receptors, native, decoys, box and exhaustiveness all held fixed; 50 decoys; only the seed varied.
+
+| Seed | `pct_holo` | `pct_apo` | `drop` |
+| --- | --- | --- | --- |
+| 1 | 63.3 | 71.4 | -8.2 |
+| 2 | 61.2 | 67.3 | -6.1 |
+| 3 | 69.4 | 67.3 | +2.0 |
+| 4 | 63.3 | 69.4 | -6.1 |
+
+Spread of `drop`: mean -4.6, sd 4.5, range -8.2 to +2.0. The native's own score barely moved at all, sd 0.01 kcal/mol in both receptors, so at exhaustiveness 8 Vina is finding the same answer every time for a ligand this size. Four seeds is a thin basis for an sd and the figure should be read as "about five points", not as 4.5.
+
+Two things follow.
+
+**The pilot drops were not rerolls.** At a noise level near 5 points, -14.6, +25.1 and -9.6 are all real movement, and +25.1 is far outside anything reseeding produced. Whatever is causing them, it is not the random search.
+
+**Testing `drop` against zero is the wrong test.** This pair has no occlusion in either structure, and it still moved by -4.6 to -9.6 points, reproducibly, with apo ranking the native better than holo. Two crystal structures of the same protein do not score a ligand identically even when both sites are open. The primary analysis in this protocol assumes they do, and they do not.
+
+That makes the Wilcoxon against zero in the analysis section unsound as written. The null has to be measured, not assumed: pairs where both structures are clear give the distribution of `drop` that receptor swapping produces on its own, and occluded pairs have to beat that distribution rather than beat zero. No change has been made to the analysis section yet.
+
