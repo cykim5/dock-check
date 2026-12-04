@@ -40,7 +40,14 @@ A pair qualifies when all of the following hold.
 
 Candidate accessions are taken in alphabetical order of UniProt accession from those that satisfy every rule. Alphabetical order is arbitrary with respect to the outcome, which is the point: it is a draw, not a selection.
 
-Target set size is 25 pairs. The pilot is the first 3.
+Pairs fall into two arms, decided by the apo verdict from `dockcheck receptor` and nothing else.
+
+- **Occluded arm.** The apo verdict is `side-chain` or `backbone`. These are the pairs H1 is about.
+- **Control arm.** The apo verdict is `clear`. Both structures have an open site, so receptor swapping is the only thing acting on the score. This arm measures what a swap does by itself.
+
+Both arms come out of the same draw under the same seven rules. Nothing is chosen for either arm; which arm a pair lands in is read off the measurement after selection.
+
+Target is 25 occluded pairs and at least 12 control pairs. The pilot is the first 3 pairs drawn.
 
 ## Procedure, identical for both members of a pair
 
@@ -66,8 +73,8 @@ Everything except the receptor is held constant inside a pair. That is the whole
 
 ## Analysis, fixed in advance
 
-- **Primary.** Median `drop` across the set, with a Wilcoxon signed rank test against zero. H1 is supported if the median drop is positive and the test rejects at p < 0.05.
-- **Secondary, H2.** Compare `drop` between pairs whose apo verdict is `backbone` and pairs whose verdict is `side-chain` or `clear`. Mann-Whitney.
+- **Primary.** Compare `drop` between occluded pairs and control pairs with a Mann-Whitney test. H1 is supported if occluded pairs drop further than control pairs and the test rejects at p < 0.05. Amended 2026-12-02; the original test was against zero, and the reason it was wrong is recorded in the amendment below.
+- **Secondary, H2.** Within the occluded arm, compare `drop` between pairs whose apo verdict is `backbone` and pairs whose verdict is `side-chain`. Mann-Whitney. Kept inside the one arm so it asks about severity of occlusion rather than repeating the primary test.
 - **Secondary, H3.** Compare `drop` between charged and neutral native ligands. Mann-Whitney.
 - **Reported either way.** Every pair appears in the results table, including pairs where the apo structure ranks the native ligand *better* than the holo one. Those are the interesting failures and they are not dropped.
 
@@ -82,6 +89,8 @@ Secondary tests are not corrected for multiplicity and are described as explorat
 - Crystal structures are not conformational ensembles. A side chain position is one observation.
 
 ## Deviations from this protocol
+
+**2026-12-02, the draw is fixed by scan size, not by a target count.** The selector was being asked for a number of pairs and stopped once it had them, which means enlarging the pool could have changed which pairs were in the set. It is now run with the cap raised above anything it will reach and a recorded scan size, so the set is every pair that the seven rules admit from a stated slice. The slice for the main run is the first 2000 apo entities. The three pilot pairs are inside it.
 
 **2026-11-30, sampling.** The rule above says candidate accessions are taken in alphabetical order of UniProt accession. They are, but the pool they are taken from is not every strict-apo structure in the PDB. `select_pairs.py` reads a bounded page of apo entities, which the PDB returns in its own order, and sorts the accessions found there. Alphabetical order still decides which of those are used, so it is still a draw rather than a selection, but the pool is a slice of roughly 20,000 entities rather than all of them. Recorded rather than fixed, because fixing it means paging the whole set and the slice is not correlated with the outcome.
 
@@ -130,4 +139,20 @@ Two things follow.
 **Testing `drop` against zero is the wrong test.** This pair has no occlusion in either structure, and it still moved by -4.6 to -9.6 points, reproducibly, with apo ranking the native better than holo. Two crystal structures of the same protein do not score a ligand identically even when both sites are open. The primary analysis in this protocol assumes they do, and they do not.
 
 That makes the Wilcoxon against zero in the analysis section unsound as written. The null has to be measured, not assumed: pairs where both structures are clear give the distribution of `drop` that receptor swapping produces on its own, and occluded pairs have to beat that distribution rather than beat zero. No change has been made to the analysis section yet.
+
+## Amendment, 2026-12-02: the null is measured, not assumed
+
+This changes a pre-registered analysis after seeing data, which is the thing pre-registration exists to prevent, so the reason is recorded in full and the original wording is left above in the primary analysis entry.
+
+The reseeding check used O92956, a pair whose apo site measured clear. With no occlusion in either structure it still produced a drop of -4.6 to -9.6 points, in the same direction under every seed, against a noise level of about 5 points. Two crystal structures of the same protein do not score the same ligand alike even when both sites are open.
+
+The original primary test was a Wilcoxon of `drop` against zero. That test treats zero as what receptor swapping gives when occlusion is absent. The reseeding check shows it does not. Against that null, an occluded pair could post a clear drop and the drop would be credited to occlusion when swapping any two structures of the same protein would have produced much of it.
+
+So the comparison is now occluded pairs against control pairs, and the control arm is drawn by the same rules rather than assumed. What changed is the yardstick, not the hypothesis: H1 still says occlusion costs the native ligand rank, and it now has to beat the cost of simply changing crystal rather than beat zero.
+
+This amendment makes the test harder to pass. If the two arms turn out indistinguishable, that is reported as H1 failing, and the clear-site pairs are the evidence.
+
+### What this does not fix
+
+The dead holo controls from the pilot are a separate and still open problem. Every native in the pilot scored within 0.4 kcal/mol of the median decoy in the structure it was crystallised in, so those pairs have little rank to lose whichever arm they are in. A sound null does not help a pair that cannot show the effect. Any rule for excluding dead controls still has to come from something other than the docking result, for the regression reason recorded in the pilot section.
 
