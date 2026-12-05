@@ -1,0 +1,2983 @@
+{
+  "rules": {
+    "max_resolution": 2.5,
+    "ligand_heavy": [
+      15,
+      45
+    ]
+  },
+  "scanned_entities": 2000,
+  "proteins_with_apo": 1151,
+  "pairs": [
+    {
+      "accession": "O00299",
+      "apo": "1K0O",
+      "holo": "1K0N",
+      "ligand": "GSH",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C(CC(=O)NC(CS)C(=O)NCC(=O)O)C(C(=O)O)N",
+      "apo_length": 241
+    },
+    {
+      "accession": "O05205",
+      "apo": "1KMZ",
+      "holo": "1KLL",
+      "ligand": "MC",
+      "ligand_heavy": 23,
+      "ligand_smiles": "CC1=C(C(=O)c2c(c3n(c2C1=O)CC(C3O)N)COC(=O)N)N",
+      "apo_length": 130
+    },
+    {
+      "accession": "O14786",
+      "apo": "1KEX",
+      "holo": "5IYY",
+      "ligand": "R40",
+      "ligand_heavy": 22,
+      "ligand_smiles": "c1ccc(cc1)COC(=O)NC(CCCNC(=N)N)C(=O)O",
+      "apo_length": 155
+    },
+    {
+      "accession": "O15527",
+      "apo": "1LWY",
+      "holo": "10MN",
+      "ligand": "A1C6R",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1ccc(cc1)COC(Cn2ccnc2)c3ccc(cc3Cl)Cl",
+      "apo_length": 324
+    },
+    {
+      "accession": "O26232",
+      "apo": "1DV7",
+      "holo": "1DVJ",
+      "ligand": "UP6",
+      "ligand_heavy": 21,
+      "ligand_smiles": "C1=NN(C(=O)NC1=O)C2C(C(C(O2)COP(=O)(O)O)O)O",
+      "apo_length": 227
+    },
+    {
+      "accession": "O26359",
+      "apo": "1G7R",
+      "holo": "1G7S",
+      "ligand": "GDP",
+      "ligand_heavy": 28,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 594
+    },
+    {
+      "accession": "O27099",
+      "apo": "1KUU",
+      "holo": "2NTK",
+      "ligand": "IMP",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)O)O)O)N=CNC2=O",
+      "apo_length": 202
+    },
+    {
+      "accession": "O27818",
+      "apo": "1EP0",
+      "holo": "1EPZ",
+      "ligand": "TYD",
+      "ligand_heavy": 25,
+      "ligand_smiles": "CC1=CN(C(=O)NC1=O)C2CC(C(O2)COP(=O)(O)OP(=O)(O)O)O",
+      "apo_length": 185
+    },
+    {
+      "accession": "O30298",
+      "apo": "1LBW",
+      "holo": "1LBX",
+      "ligand": "IPD",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1(C(C(C(C(C1O)O)OP(=O)([O-])[O-])O)O)O",
+      "apo_length": 252
+    },
+    {
+      "accession": "O33199",
+      "apo": "1MP2",
+      "holo": "1MK1",
+      "ligand": "APR",
+      "ligand_heavy": 36,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OCC4C(C(C(O4)O)O)O)O)O)N",
+      "apo_length": 207
+    },
+    {
+      "accession": "O43001",
+      "apo": "1I9Y",
+      "holo": "1I9Z",
+      "ligand": "2IP",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C1(C(C(C(C(C1OP(=O)(O)O)O)O)OP(=O)(O)O)O)O",
+      "apo_length": 347
+    },
+    {
+      "accession": "O55012",
+      "apo": "1HF8",
+      "holo": "1HG2",
+      "ligand": "IP2",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C1(C(C(C(C(C1O)OP(=O)(O)O)OP(=O)(O)O)O)O)O",
+      "apo_length": 289
+    },
+    {
+      "accession": "O58328",
+      "apo": "1L2L",
+      "holo": "5O0J",
+      "ligand": "8BR",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc(c2c(n1)n(c(n2)Br)C3C(C(C(O3)COP(=O)(O)O)O)O)N",
+      "apo_length": 457
+    },
+    {
+      "accession": "O59952",
+      "apo": "1DU4",
+      "holo": "1GT6",
+      "ligand": "OLA",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CCCCCCCCC=CCCCCCCCC(=O)O",
+      "apo_length": 269
+    },
+    {
+      "accession": "O66529",
+      "apo": "1HQK",
+      "holo": "1NQU",
+      "ligand": "RDL",
+      "ligand_heavy": 23,
+      "ligand_smiles": "C(C(C(C(CO)O)O)O)N1C2=C(C(=O)NC(=O)N2)NC(=O)C1=O",
+      "apo_length": 154
+    },
+    {
+      "accession": "O67135",
+      "apo": "1C3P",
+      "holo": "1C3R",
+      "ligand": "TSN",
+      "ligand_heavy": 22,
+      "ligand_smiles": "CC(C=C(C)C=CC(=O)NO)C(=O)c1ccc(cc1)N(C)C",
+      "apo_length": 375
+    },
+    {
+      "accession": "O68720",
+      "apo": "1HUF",
+      "holo": "2Y2F",
+      "ligand": "YI1",
+      "ligand_heavy": 22,
+      "ligand_smiles": "c1cc(cc(c1)C(F)(F)P(=O)(O)O)c2ccc(cc2)CO[NH3+]",
+      "apo_length": 140
+    },
+    {
+      "accession": "O74237",
+      "apo": "1JEZ",
+      "holo": "1MI3",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 322
+    },
+    {
+      "accession": "O77093",
+      "apo": "1FG4",
+      "holo": "1I5G",
+      "ligand": "TS5",
+      "ligand_heavy": 29,
+      "ligand_smiles": "C(CCNCCCNC(=O)CNC(=O)C(CS)NC(=O)CCC(C(=O)O)N)CN",
+      "apo_length": 149
+    },
+    {
+      "accession": "O85465",
+      "apo": "1A3H",
+      "holo": "1H2J",
+      "ligand": "DCB",
+      "ligand_heavy": 35,
+      "ligand_smiles": "c1cc(c(cc1[N+](=O)[O-])[N+](=O)[O-])OC2C(C(C(C(O2)CO)OC3C(C(C(C(O3)CO)O)O)O)O)F",
+      "apo_length": 300
+    },
+    {
+      "accession": "O88339",
+      "apo": "1EYH",
+      "holo": "1H0A",
+      "ligand": "I3P",
+      "ligand_heavy": 24,
+      "ligand_smiles": "C1(C(C(C(C(C1OP(=O)(O)O)O)OP(=O)(O)O)OP(=O)(O)O)O)O",
+      "apo_length": 144
+    },
+    {
+      "accession": "O92956",
+      "apo": "1ASV",
+      "holo": "1A5V",
+      "ligand": "Y3",
+      "ligand_heavy": 23,
+      "ligand_smiles": "CC(=O)Nc1cc(cc2c1c(cc(c2)S(=O)(=O)O)O)S(=O)(=O)O",
+      "apo_length": 162
+    },
+    {
+      "accession": "P00282",
+      "apo": "1E65",
+      "holo": "1BEX",
+      "ligand": "RBU",
+      "ligand_heavy": 30,
+      "ligand_smiles": "C1=CC2=[N](C=C1)[Ru]3([N]4=C2C=CC=C4)([N]5=C(C=CC=C5)C6=[N]3C=CC=C6)[N]7=CNC=C7",
+      "apo_length": 128
+    },
+    {
+      "accession": "P00509",
+      "apo": "1BQD",
+      "holo": "1AAW",
+      "ligand": "PLP",
+      "ligand_heavy": 16,
+      "ligand_smiles": "Cc1c(c(c(cn1)COP(=O)(O)O)C=O)O",
+      "apo_length": 396
+    },
+    {
+      "accession": "P00524",
+      "apo": "1BKL",
+      "holo": "1BKM",
+      "ligand": "1C5",
+      "ligand_heavy": 41,
+      "ligand_smiles": "CC(=O)NC(Cc1ccc(cc1)OP(=O)(O)O)C(=O)NC(CCC(=O)O)C(=O)NC(CCC2CCCCC2)C(=O)N",
+      "apo_length": 113
+    },
+    {
+      "accession": "P00573",
+      "apo": "1CEZ",
+      "holo": "2PI4",
+      "ligand": "GH3",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc2c(n1C3C(CC(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)N=C(NC2=O)N",
+      "apo_length": 883
+    },
+    {
+      "accession": "P00590",
+      "apo": "1AGY",
+      "holo": "1OXM",
+      "ligand": "TC4",
+      "ligand_heavy": 26,
+      "ligand_smiles": "CCCCNC(=O)OCC(COP(=O)CCCC)OC(=O)NCCCC",
+      "apo_length": 200
+    },
+    {
+      "accession": "P00639",
+      "apo": "1DNK",
+      "holo": "2DNJ",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 260
+    },
+    {
+      "accession": "P00644",
+      "apo": "1EQV",
+      "holo": "1A2T",
+      "ligand": "THP",
+      "ligand_heavy": 25,
+      "ligand_smiles": "CC1=CN(C(=O)NC1=O)C2CC(C(O2)COP(=O)(O)O)OP(=O)(O)O",
+      "apo_length": 136
+    },
+    {
+      "accession": "P00649",
+      "apo": "1GOU",
+      "holo": "1GOY",
+      "ligand": "3GP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)CO)OP(=O)(O)O)O)N=C(NC2=O)N",
+      "apo_length": 116
+    },
+    {
+      "accession": "P00651",
+      "apo": "1B2M",
+      "holo": "1BIR",
+      "ligand": "2GP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)CO)O)OP(=O)(O)O)N=C(NC2=O)N",
+      "apo_length": 104
+    },
+    {
+      "accession": "P00711",
+      "apo": "1F6R",
+      "holo": "7EKA",
+      "ligand": "EGT",
+      "ligand_heavy": 22,
+      "ligand_smiles": "c1c(cc(c(c1O)O)O)C2C(Cc3c(cc(cc3O2)O)O)O",
+      "apo_length": 123
+    },
+    {
+      "accession": "P00717",
+      "apo": "1GBS",
+      "holo": "1LSP",
+      "ligand": "BUL",
+      "ligand_heavy": 35,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1OC2CC(NC2CO)C(=O)NCCS(=O)(=O)O)CO)OS(=O)(=O)O)O",
+      "apo_length": 185
+    },
+    {
+      "accession": "P00730",
+      "apo": "1ARL",
+      "holo": "1CBX",
+      "ligand": "BZS",
+      "ligand_heavy": 15,
+      "ligand_smiles": "c1ccc(cc1)CC(CC(=O)O)C(=O)O",
+      "apo_length": 307
+    },
+    {
+      "accession": "P00746",
+      "apo": "1DSU",
+      "holo": "5FBE",
+      "ligand": "5W5",
+      "ligand_heavy": 33,
+      "ligand_smiles": "COC(=O)c1ccccc1CNC(=O)N2CCCC2C(=O)Nc3cccc(c3)OC(F)(F)F",
+      "apo_length": 228
+    },
+    {
+      "accession": "P00747",
+      "apo": "1DDJ",
+      "holo": "4CIK",
+      "ligand": "XO3",
+      "ligand_heavy": 19,
+      "ligand_smiles": "c1ccc(cc1)CC2CC(CCN2)C3=CC(=O)NO3",
+      "apo_length": 247
+    },
+    {
+      "accession": "P00751",
+      "apo": "1DLE",
+      "holo": "2OK5",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 298
+    },
+    {
+      "accession": "P00766",
+      "apo": "1CHG",
+      "holo": "4Q2K",
+      "ligand": "5BF",
+      "ligand_heavy": 45,
+      "ligand_smiles": "c1ccc(cc1)CC(C=O)NC(=O)C2Cc3ccc(cc3)OCCCCOc4ccc(cc4)CCC(=O)c5ccc([nH]5)C(=O)N2",
+      "apo_length": 245
+    },
+    {
+      "accession": "P00787",
+      "apo": "1CPJ",
+      "holo": "1THE",
+      "ligand": "0E6",
+      "ligand_heavy": 36,
+      "ligand_smiles": "c1ccc(cc1)COCC(C(=O)CCl)NC(=O)C(CCCNC(=[NH2+])N)NC(=O)OCc2ccccc2",
+      "apo_length": 260
+    },
+    {
+      "accession": "P00803",
+      "apo": "1KN9",
+      "holo": "1B12",
+      "ligand": "1PN",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CC(C(C=O)C1NC(=CS1)C(=O)OCC=C)OC(=O)C",
+      "apo_length": 249
+    },
+    {
+      "accession": "P00807",
+      "apo": "1BLP",
+      "holo": "1BLH",
+      "ligand": "FOS",
+      "ligand_heavy": 16,
+      "ligand_smiles": "c1ccc(cc1)COC(=O)NCP(=O)(O)O",
+      "apo_length": 257
+    },
+    {
+      "accession": "P00883",
+      "apo": "1EX5",
+      "holo": "1ZAI",
+      "ligand": "2FP",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C(C(C(C(C(=O)COP(=O)(O)O)O)O)O)OP(=O)(O)O",
+      "apo_length": 363
+    },
+    {
+      "accession": "P00918",
+      "apo": "1CVF",
+      "holo": "1A42",
+      "ligand": "BZU",
+      "ligand_heavy": 23,
+      "ligand_smiles": "CCNC1CN(S(=O)(=O)c2c1cc(s2)S(=O)(=O)N)CCOCC",
+      "apo_length": 259
+    },
+    {
+      "accession": "P01009",
+      "apo": "1IZ2",
+      "holo": "7AEL",
+      "ligand": "R7Z",
+      "ligand_heavy": 27,
+      "ligand_smiles": "CCCC(C(c1cccc(c1C)F)O)NC(=O)c2cccc3c2CC(=O)N3",
+      "apo_length": 394
+    },
+    {
+      "accession": "P01012",
+      "apo": "1JTI",
+      "holo": "1UHG",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 385
+    },
+    {
+      "accession": "P01070",
+      "apo": "1AVU",
+      "holo": "6NTT",
+      "ligand": "21D",
+      "ligand_heavy": 18,
+      "ligand_smiles": "c1cc2c(cccc2S(=O)(=O)O)c(c1)S(=O)(=O)O",
+      "apo_length": 181
+    },
+    {
+      "accession": "P01139",
+      "apo": "1BET",
+      "holo": "4EAX",
+      "ligand": "S12",
+      "ligand_heavy": 35,
+      "ligand_smiles": "CCCCCCCCC=CCCCCCCCC(=O)OCC(COP(=O)(O)OCC(C(=O)O)N)O",
+      "apo_length": 107
+    },
+    {
+      "accession": "P01375",
+      "apo": "1A8M",
+      "holo": "2AZ5",
+      "ligand": "307",
+      "ligand_heavy": 40,
+      "ligand_smiles": "Cc1cc2c(cc1C)OC=C(C2=O)CN(C)CCN(C)Cc3cn(c4c3cccc4)c5cccc(c5)C(F)(F)F",
+      "apo_length": 157
+    },
+    {
+      "accession": "P01556",
+      "apo": "1CHQ",
+      "holo": "1JR0",
+      "ligand": "A24",
+      "ligand_heavy": 32,
+      "ligand_smiles": "c1c(cc(cc1[N+](=O)[O-])OC2C(C(C(C(O2)CO)O)O)O)C(=O)NCCN3CCOCC3",
+      "apo_length": 103
+    },
+    {
+      "accession": "P01584",
+      "apo": "1HIB",
+      "holo": "5R87",
+      "ligand": "K0G",
+      "ligand_heavy": 16,
+      "ligand_smiles": "c1ccc(cc1)NC(=O)Nc2cccnc2",
+      "apo_length": 153
+    },
+    {
+      "accession": "P01709",
+      "apo": "1DCL",
+      "holo": "5ACL",
+      "ligand": "SAS",
+      "ligand_heavy": 28,
+      "ligand_smiles": "c1ccnc(c1)NS(=O)(=O)c2ccc(cc2)N=Nc3ccc(c(c3)C(=O)O)O",
+      "apo_length": 216
+    },
+    {
+      "accession": "P01857",
+      "apo": "1H3X",
+      "holo": "4ACP",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 223
+    },
+    {
+      "accession": "P02649",
+      "apo": "1BZ4",
+      "holo": "6NCO",
+      "ligand": "KQP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "CC(C)(c1ccc(cc1)c2cc(cc(c2)Cl)C3(CCC3)C(=N)N)O",
+      "apo_length": 144
+    },
+    {
+      "accession": "P02693",
+      "apo": "1DC9",
+      "holo": "1ICM",
+      "ligand": "MYR",
+      "ligand_heavy": 16,
+      "ligand_smiles": "CCCCCCCCCCCCCC(=O)O",
+      "apo_length": 131
+    },
+    {
+      "accession": "P02753",
+      "apo": "1BRQ",
+      "holo": "13AH",
+      "ligand": "A1DE1",
+      "ligand_heavy": 32,
+      "ligand_smiles": "CC(=O)N1CCc2c([nH]nc2C(=O)N3CCC(CC3)c4ccc(c(c4C(F)(F)F)F)F)C1",
+      "apo_length": 182
+    },
+    {
+      "accession": "P02754",
+      "apo": "1BSY",
+      "holo": "1B0O",
+      "ligand": "PLM",
+      "ligand_heavy": 18,
+      "ligand_smiles": "CCCCCCCCCCCCCCCC(=O)O",
+      "apo_length": 162
+    },
+    {
+      "accession": "P02766",
+      "apo": "1BZE",
+      "holo": "1BM7",
+      "ligand": "FLF",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1ccc(c(c1)C(=O)O)Nc2cccc(c2)C(F)(F)F",
+      "apo_length": 127
+    },
+    {
+      "accession": "P02767",
+      "apo": "1GKE",
+      "holo": "1IE4",
+      "ligand": "T44",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1c(cc(c(c1I)Oc2cc(c(c(c2)I)O)I)I)CC(C(=O)O)N",
+      "apo_length": 120
+    },
+    {
+      "accession": "P02768",
+      "apo": "1AO6",
+      "holo": "1BJ5",
+      "ligand": "MYR",
+      "ligand_heavy": 16,
+      "ligand_smiles": "CCCCCCCCCCCCCC(=O)O",
+      "apo_length": 585
+    },
+    {
+      "accession": "P02829",
+      "apo": "1AH6",
+      "holo": "1A4H",
+      "ligand": "GDM",
+      "ligand_heavy": 40,
+      "ligand_smiles": "CC1CC(C(C(C=C(C(C(C=CC=C(C(=O)NC2=CC(=O)C(=C(C1)C2=O)OC)C)OC)OC(=O)N)C)C)O)OC",
+      "apo_length": 220
+    },
+    {
+      "accession": "P02879",
+      "apo": "1IFT",
+      "holo": "1BR5",
+      "ligand": "NEO",
+      "ligand_heavy": 18,
+      "ligand_smiles": "c1c(nc2c(n1)N=C(NC2=O)N)C(C(CO)O)O",
+      "apo_length": 263
+    },
+    {
+      "accession": "P03211",
+      "apo": "1B3T",
+      "holo": "6NPI",
+      "ligand": "KW1",
+      "ligand_heavy": 16,
+      "ligand_smiles": "Cc1c(c(no1)NC(=O)CSCC(=O)O)Br",
+      "apo_length": 147
+    },
+    {
+      "accession": "P03300",
+      "apo": "1L1N",
+      "holo": "1RA7",
+      "ligand": "GTP",
+      "ligand_heavy": 32,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 183
+    },
+    {
+      "accession": "P03355",
+      "apo": "1D1U",
+      "holo": "1ZTT",
+      "ligand": "NT",
+      "ligand_heavy": 31,
+      "ligand_smiles": "Cn1cc(cc1C(=O)Nc2cc(n(c2)C)C(=O)NCCC(=N)N)NC(=O)CNC(=N)N",
+      "apo_length": 255
+    },
+    {
+      "accession": "P03366",
+      "apo": "1HAR",
+      "holo": "1A9M",
+      "ligand": "U0E",
+      "ligand_heavy": 42,
+      "ligand_smiles": "CC(C)C(CC(C(CC1CCCCC1)NC(=O)C)O)C(=O)NC(CCC(=O)N)C(=O)NC(CCCNC(=N)N)C(=O)N",
+      "apo_length": 216
+    },
+    {
+      "accession": "P03962",
+      "apo": "1DQW",
+      "holo": "1DQX",
+      "ligand": "BMP",
+      "ligand_heavy": 22,
+      "ligand_smiles": "C1=C(N(C(=O)NC1=O)C2C(C(C(O2)COP(=O)(O)O)O)O)O",
+      "apo_length": 267
+    },
+    {
+      "accession": "P04117",
+      "apo": "1ALB",
+      "holo": "1ADL",
+      "ligand": "ACD",
+      "ligand_heavy": 22,
+      "ligand_smiles": "CCCCCC=CCC=CCC=CCC=CCCCC(=O)O",
+      "apo_length": 131
+    },
+    {
+      "accession": "P04275",
+      "apo": "1ATZ",
+      "holo": "3GXB",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 189
+    },
+    {
+      "accession": "P04547",
+      "apo": "1BGT",
+      "holo": "1BGU",
+      "ligand": "UDP",
+      "ligand_heavy": 25,
+      "ligand_smiles": "C1=CN(C(=O)NC1=O)C2C(C(C(O2)COP(=O)(O)OP(=O)(O)O)O)O",
+      "apo_length": 351
+    },
+    {
+      "accession": "P04578",
+      "apo": "1DLB",
+      "holo": "4JPJ",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 68
+    },
+    {
+      "accession": "P04584",
+      "apo": "1HSI",
+      "holo": "1HII",
+      "ligand": "C20",
+      "ligand_heavy": 41,
+      "ligand_smiles": "CC(C)C(C(=O)NC(Cc1ccccc1)C(CN(CC2CCCCC2)NC(=O)C(C(C)C)NC(=O)C)O)NC(=O)C",
+      "apo_length": 99
+    },
+    {
+      "accession": "P04585",
+      "apo": "1G6L",
+      "holo": "1DMP",
+      "ligand": "DMQ",
+      "ligand_heavy": 40,
+      "ligand_smiles": "c1ccc(cc1)CC2C(C(C(N(C(=O)N2Cc3cccc(c3)N)Cc4cccc(c4)N)Cc5ccccc5)O)O",
+      "apo_length": 203
+    },
+    {
+      "accession": "P04905",
+      "apo": "1GSC",
+      "holo": "1MTC",
+      "ligand": "GPR",
+      "ligand_heavy": 35,
+      "ligand_smiles": "c1ccc2c(c1)-c3ccccc3C(C2O)SCC(C(=O)NCC(=O)O)NC(=O)CCC(C(=O)O)N",
+      "apo_length": 217
+    },
+    {
+      "accession": "P05067",
+      "apo": "1AAP",
+      "holo": "3OVJ",
+      "ligand": "ORA",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1ccc(cc1)N=Nc2c(ccc3c2c(cc(c3)S(=O)(=O)O)S(=O)(=O)O)O",
+      "apo_length": 58
+    },
+    {
+      "accession": "P05121",
+      "apo": "1DVN",
+      "holo": "3UT3",
+      "ligand": "EMJ",
+      "ligand_heavy": 21,
+      "ligand_smiles": "CCCCCCCCCCCC1=C(C(=O)C=C(C1=O)O)O",
+      "apo_length": 379
+    },
+    {
+      "accession": "P05364",
+      "apo": "1GCE",
+      "holo": "1BLS",
+      "ligand": "IPP",
+      "ligand_heavy": 15,
+      "ligand_smiles": "c1cc(ccc1CC(=O)NCP(=O)O)I",
+      "apo_length": 364
+    },
+    {
+      "accession": "P05798",
+      "apo": "1BOX",
+      "holo": "1GMP",
+      "ligand": "2GP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)CO)O)OP(=O)(O)O)N=C(NC2=O)N",
+      "apo_length": 96
+    },
+    {
+      "accession": "P05896",
+      "apo": "1AZ5",
+      "holo": "1SIV",
+      "ligand": "PSI",
+      "ligand_heavy": 41,
+      "ligand_smiles": "CC(C)C(C(=O)NC(C(C)C)C(=O)OC)NC(=O)CCC(C(Cc1ccccc1)NC(=O)C(C)NC(=O)C(C)N)O",
+      "apo_length": 99
+    },
+    {
+      "accession": "P06229",
+      "apo": "1EXN",
+      "holo": "5HML",
+      "ligand": "B3P",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C(CNC(CO)(CO)CO)CNC(CO)(CO)CO",
+      "apo_length": 290
+    },
+    {
+      "accession": "P06612",
+      "apo": "1CY9",
+      "holo": "1CY0",
+      "ligand": "A3P",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)O)OP(=O)(O)O)O)N",
+      "apo_length": 264
+    },
+    {
+      "accession": "P06709",
+      "apo": "1BIA",
+      "holo": "1HXD",
+      "ligand": "BTN",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1C2C(C(S1)CCCCC(=O)O)NC(=O)N2",
+      "apo_length": 321
+    },
+    {
+      "accession": "P06744",
+      "apo": "1JLH",
+      "holo": "9FKC",
+      "ligand": "1PE",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C(COCCOCCOCCOCCO)O",
+      "apo_length": 558
+    },
+    {
+      "accession": "P06786",
+      "apo": "1BJT",
+      "holo": "1PVG",
+      "ligand": "ANP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(NP(=O)(O)O)O)O)O)N",
+      "apo_length": 793
+    },
+    {
+      "accession": "P06911",
+      "apo": "1EPA",
+      "holo": "1EPB",
+      "ligand": "9CR",
+      "ligand_heavy": 22,
+      "ligand_smiles": "CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC(=O)O)C)C",
+      "apo_length": 164
+    },
+    {
+      "accession": "P06968",
+      "apo": "1DUP",
+      "holo": "1DUD",
+      "ligand": "DUD",
+      "ligand_heavy": 24,
+      "ligand_smiles": "C1C(C(OC1N2C=CC(=O)NC2=O)COP(=O)(O)OP(=O)(O)O)O",
+      "apo_length": 152
+    },
+    {
+      "accession": "P07102",
+      "apo": "1DKL",
+      "holo": "1DKP",
+      "ligand": "IHP",
+      "ligand_heavy": 36,
+      "ligand_smiles": "C1(C(C(C(C(C1OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O",
+      "apo_length": 410
+    },
+    {
+      "accession": "P07254",
+      "apo": "1CTN",
+      "holo": "1FFQ",
+      "ligand": "AMI",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CN(C)C1=NC2C(C(C(C2O1)CO)O)O",
+      "apo_length": 540
+    },
+    {
+      "accession": "P07445",
+      "apo": "1DMN",
+      "holo": "1CQS",
+      "ligand": "EQU",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CC12CCc3c4ccc(cc4ccc3C1CCC2=O)O",
+      "apo_length": 131
+    },
+    {
+      "accession": "P07674",
+      "apo": "1IGU",
+      "holo": "8QA8",
+      "ligand": "CTP",
+      "ligand_heavy": 29,
+      "ligand_smiles": "C1=CN(C(=O)N=C1N)C2C(C(C(O2)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O",
+      "apo_length": 62
+    },
+    {
+      "accession": "P07711",
+      "apo": "1CS8",
+      "holo": "2XU1",
+      "ligand": "424",
+      "ligand_heavy": 35,
+      "ligand_smiles": "[H]N=CC1(CC1)NC(=O)C2CC(CN2C(=O)C3(CC3)c4ccc(cc4)Cl)S(=O)(=O)c5ccccc5Cl",
+      "apo_length": 316
+    },
+    {
+      "accession": "P07986",
+      "apo": "1FH9",
+      "holo": "1J01",
+      "ligand": "XIL",
+      "ligand_heavy": 18,
+      "ligand_smiles": "C1CNC(=O)C(C1OC2C(C(C(CO2)O)O)O)O",
+      "apo_length": 312
+    },
+    {
+      "accession": "P08244",
+      "apo": "1L2U",
+      "holo": "1EIX",
+      "ligand": "BMQ",
+      "ligand_heavy": 22,
+      "ligand_smiles": "C1C(=O)NC(=O)N(C1=O)C2C(C(C(O2)COP(=O)(O)O)O)O",
+      "apo_length": 245
+    },
+    {
+      "accession": "P08263",
+      "apo": "1GSD",
+      "holo": "1K3L",
+      "ligand": "GTX",
+      "ligand_heavy": 26,
+      "ligand_smiles": "CCCCCCSCC(C(=O)NCC(=O)O)NC(=O)CCC(C(=O)O)[NH3+]",
+      "apo_length": 221
+    },
+    {
+      "accession": "P08515",
+      "apo": "1GTA",
+      "holo": "10ZF",
+      "ligand": "A1DCD",
+      "ligand_heavy": 39,
+      "ligand_smiles": "CC1(CCC1)NCc2cc3c(c(c2)C(F)(F)F)CN(C3=O)c4cccc(c4)C5(CC(C5)OC)c6nncn6C",
+      "apo_length": 218
+    },
+    {
+      "accession": "P08519",
+      "apo": "1KIV",
+      "holo": "4BV5",
+      "ligand": "5C3",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1ccc(cc1)S(=O)(=O)NC(=O)C2CCC(CC2)CN",
+      "apo_length": 78
+    },
+    {
+      "accession": "P08659",
+      "apo": "1LCI",
+      "holo": "3IES",
+      "ligand": "M24",
+      "ligand_heavy": 43,
+      "ligand_smiles": "c1ccc(c(c1)c2nc(no2)c3cccc(c3)C(=O)OP(=O)(O)OCC4C(C(C(O4)n5cnc6c5ncnc6N)O)O)F",
+      "apo_length": 550
+    },
+    {
+      "accession": "P08661",
+      "apo": "1BV4",
+      "holo": "1KZD",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 118
+    },
+    {
+      "accession": "P08921",
+      "apo": "1A6P",
+      "holo": "1CCZ",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 94
+    },
+    {
+      "accession": "P09038",
+      "apo": "1BFG",
+      "holo": "5X1O",
+      "ligand": "I3P",
+      "ligand_heavy": 24,
+      "ligand_smiles": "C1(C(C(C(C(C1OP(=O)(O)O)O)OP(=O)(O)O)OP(=O)(O)O)O)O",
+      "apo_length": 146
+    },
+    {
+      "accession": "P09211",
+      "apo": "1EOH",
+      "holo": "10GS",
+      "ligand": "VWW",
+      "ligand_heavy": 33,
+      "ligand_smiles": "c1ccc(cc1)CSCC(C(=O)NC(c2ccccc2)C(=O)O)NC(=O)CCC(C(=O)O)N",
+      "apo_length": 209
+    },
+    {
+      "accession": "P09464",
+      "apo": "1KXO",
+      "holo": "1BBP",
+      "ligand": "BLV",
+      "ligand_heavy": 43,
+      "ligand_smiles": "Cc1c(c([nH]c1C=C2C(=C(C(=O)N2)CCC(=O)O)C)C=C3C(=C(C(=CC4=NC(=O)C(=C4C)CCC(=O)O)N3)C=C)C)C=C",
+      "apo_length": 184
+    },
+    {
+      "accession": "P09651",
+      "apo": "1HA1",
+      "holo": "9F4D",
+      "ligand": "JH1",
+      "ligand_heavy": 18,
+      "ligand_smiles": "CCn1cc(cn1)C(=O)NCc2ccc(cc2)F",
+      "apo_length": 184
+    },
+    {
+      "accession": "P0A0Z8",
+      "apo": "1EZI",
+      "holo": "1EYR",
+      "ligand": "CDP",
+      "ligand_heavy": 25,
+      "ligand_smiles": "C1=CN(C(=O)N=C1N)C2C(C(C(O2)COP(=O)(O)OP(=O)(O)O)O)O",
+      "apo_length": 228
+    },
+    {
+      "accession": "P0A2W6",
+      "apo": "1FTF",
+      "holo": "1FTH",
+      "ligand": "A3P",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)O)OP(=O)(O)O)O)N",
+      "apo_length": 122
+    },
+    {
+      "accession": "P0A6F5",
+      "apo": "1DK7",
+      "holo": "1KP8",
+      "ligand": "AGS",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=S)(O)O)O)O)N",
+      "apo_length": 146
+    },
+    {
+      "accession": "P0A6Q3",
+      "apo": "1MKB",
+      "holo": "1MKA",
+      "ligand": "DAC",
+      "ligand_heavy": 18,
+      "ligand_smiles": "CCCCCCCC=CC(=O)SCCNC(=O)C",
+      "apo_length": 171
+    },
+    {
+      "accession": "P0A6R0",
+      "apo": "1HNK",
+      "holo": "1MZS",
+      "ligand": "669",
+      "ligand_heavy": 30,
+      "ligand_smiles": "c1cc(c(c(c1)Cl)COc2ccc3c(c2)cc(n3CCCCCC(=O)O)C(=O)O)Cl",
+      "apo_length": 317
+    },
+    {
+      "accession": "P0A6X3",
+      "apo": "1HK9",
+      "holo": "3QO3",
+      "ligand": "ATP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 74
+    },
+    {
+      "accession": "P0A738",
+      "apo": "1EKR",
+      "holo": "4PYA",
+      "ligand": "2X3",
+      "ligand_heavy": 32,
+      "ligand_smiles": "C(C1C2(C(C(O1)N3C2NC4=C3N=C(NC4=O)N)O)O)OP(=O)(O)OP(=O)(O)OP(=O)(O)O",
+      "apo_length": 161
+    },
+    {
+      "accession": "P0A759",
+      "apo": "1CD5",
+      "holo": "1FQO",
+      "ligand": "F6R",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C(C(C(C(C(=O)CO)O)O)O)OP(=O)(O)O",
+      "apo_length": 266
+    },
+    {
+      "accession": "P0A794",
+      "apo": "1HO1",
+      "holo": "1HO4",
+      "ligand": "PXP",
+      "ligand_heavy": 16,
+      "ligand_smiles": "Cc1c(c(c(cn1)COP(=O)(O)O)CO)O",
+      "apo_length": 242
+    },
+    {
+      "accession": "P0A7D4",
+      "apo": "1ADI",
+      "holo": "1HON",
+      "ligand": "GNH",
+      "ligand_heavy": 28,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)OP(=O)(N)O)O)O)N=C(NC2=O)N",
+      "apo_length": 431
+    },
+    {
+      "accession": "P0A7Y4",
+      "apo": "1F21",
+      "holo": "3HYF",
+      "ligand": "ON1",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1cc(c(cc1Cc2nc(c(c(n2)O)O)C(=O)O)Cl)Cl",
+      "apo_length": 155
+    },
+    {
+      "accession": "P0A870",
+      "apo": "1I2N",
+      "holo": "4RZ6",
+      "ligand": "P6G",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C(COCCOCCOCCOCCOCCO)O",
+      "apo_length": 316
+    },
+    {
+      "accession": "P0A884",
+      "apo": "1AJM",
+      "holo": "1AOB",
+      "ligand": "DDU",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC1C(CC(O1)N2C=CC(=O)NC2=O)O",
+      "apo_length": 264
+    },
+    {
+      "accession": "P0A8U6",
+      "apo": "1MJM",
+      "holo": "1CMC",
+      "ligand": "SAM",
+      "ligand_heavy": 27,
+      "ligand_smiles": "C[S+](CCC(C(=O)[O-])N)CC1C(C(C(O1)n2cnc3c2ncnc3N)O)O",
+      "apo_length": 104
+    },
+    {
+      "accession": "P0A953",
+      "apo": "1DD8",
+      "holo": "1FJ8",
+      "ligand": "CER",
+      "ligand_heavy": 16,
+      "ligand_smiles": "CC=CCC=CCCC(=O)C(CC(=O)N)O",
+      "apo_length": 406
+    },
+    {
+      "accession": "P0A988",
+      "apo": "1MMI",
+      "holo": "3BEP",
+      "ligand": "5CY",
+      "ligand_heavy": 35,
+      "ligand_smiles": "CC1(c2ccccc2[N+](=C1C=CC=CC=C3C(c4ccccc4N3CCCO)(C)C)CCCO)C",
+      "apo_length": 366
+    },
+    {
+      "accession": "P0A9B2",
+      "apo": "1DC5",
+      "holo": "1DC6",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 330
+    },
+    {
+      "accession": "P0A9J4",
+      "apo": "1KS9",
+      "holo": "1YON",
+      "ligand": "A2R",
+      "ligand_heavy": 40,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OCC4C(C(C(O4)O)O)O)O)OP(=O)(O)O)N",
+      "apo_length": 291
+    },
+    {
+      "accession": "P0A9M5",
+      "apo": "1A98",
+      "holo": "1A95",
+      "ligand": "PCP",
+      "ligand_heavy": 22,
+      "ligand_smiles": "C1C(C(C(C1OP(=O)(O)OP(=O)(O)O)O)O)COP(=O)(O)O",
+      "apo_length": 152
+    },
+    {
+      "accession": "P0AAI5",
+      "apo": "1KAS",
+      "holo": "3G11",
+      "ligand": "P9C",
+      "ligand_heavy": 38,
+      "ligand_smiles": "CC12CC34CC1CC(C3C(C(=O)CC4c5ccccc5)(C)CCC(=O)Nc6c(ccc(c6O)C(=O)O)O)O2",
+      "apo_length": 412
+    },
+    {
+      "accession": "P0ABH9",
+      "apo": "1K6K",
+      "holo": "1R6B",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 143
+    },
+    {
+      "accession": "P0ABP8",
+      "apo": "1ECP",
+      "holo": "1A69",
+      "ligand": "FMB",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C1=Nc2c(n[nH]c2C(=O)N1)C3C(C(C(O3)CO)O)O",
+      "apo_length": 238
+    },
+    {
+      "accession": "P0ACT4",
+      "apo": "1A6I",
+      "holo": "1ORK",
+      "ligand": "ATC",
+      "ligand_heavy": 37,
+      "ligand_smiles": "CN(C)CC(=O)Nc1ccc2c(c1O)C(=O)C3=C(C4(C(CC3C2)C(C(=C(C4=O)C(=O)N)O)N(C)C)O)O",
+      "apo_length": 217
+    },
+    {
+      "accession": "P0AEB2",
+      "apo": "1HD8",
+      "holo": "1Z6F",
+      "ligand": "BO9",
+      "ligand_heavy": 41,
+      "ligand_smiles": "B(C(C)NC(=O)C(CCCCNC(=O)OCc1ccccc1)NC(=O)CCC(C(=O)O)NC(=O)OC(C)(C)C)(O)O",
+      "apo_length": 363
+    },
+    {
+      "accession": "P0AEG4",
+      "apo": "1ACV",
+      "holo": "1U3A",
+      "ligand": "PE5",
+      "ligand_heavy": 27,
+      "ligand_smiles": "CCOCCOCCOCCOCCOCCOCCOCCOCCO",
+      "apo_length": 189
+    },
+    {
+      "accession": "P0AEQ3",
+      "apo": "1GGG",
+      "holo": "9P4E",
+      "ligand": "A1C21",
+      "ligand_heavy": 38,
+      "ligand_smiles": "C1CN(CCN(CCN(CCN1CC(=O)NCCNC(=O)CCC(=O)O)CC(=O)O)CC(=O)O)CC(=O)O",
+      "apo_length": 226
+    },
+    {
+      "accession": "P0AEX9",
+      "apo": "1ANF",
+      "holo": "3CSB",
+      "ligand": "1PE",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C(COCCOCCOCCOCCO)O",
+      "apo_length": 370
+    },
+    {
+      "accession": "P0AFL3",
+      "apo": "1J2A",
+      "holo": "7ZFM",
+      "ligand": "P6G",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C(COCCOCCOCCOCCOCCO)O",
+      "apo_length": 166
+    },
+    {
+      "accession": "P0C890",
+      "apo": "1GV1",
+      "holo": "1GUZ",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 310
+    },
+    {
+      "accession": "P0CK31",
+      "apo": "1MUK",
+      "holo": "1N35",
+      "ligand": "CH1",
+      "ligand_heavy": 28,
+      "ligand_smiles": "C1C(OC(C1O)N2C=CC(=NC2=O)N)COP(=O)(O)OP(=O)(O)OP(=O)(O)O",
+      "apo_length": 1267
+    },
+    {
+      "accession": "P0DJQ7",
+      "apo": "1M1Z",
+      "holo": "1MBZ",
+      "ligand": "IOT",
+      "ligand_heavy": 38,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OC(=O)CNC(CCCNC(=N)N)C(=O)O)O)O)N",
+      "apo_length": 513
+    },
+    {
+      "accession": "P0DTD1",
+      "apo": "12VU",
+      "holo": "10DV",
+      "ligand": "7YY",
+      "ligand_heavy": 37,
+      "ligand_smiles": "Cn1cc2cc(c(cc2n1)Cl)NC3=NC(=O)N(C(=O)N3Cc4cc(c(cc4F)F)F)Cc5ncn(n5)C",
+      "apo_length": 306
+    },
+    {
+      "accession": "P10104",
+      "apo": "1AVY",
+      "holo": "4NCW",
+      "ligand": "2KN",
+      "ligand_heavy": 21,
+      "ligand_smiles": "CCNC(=O)c1cc(cc(c1)C(=O)NCC)C(=O)NCC",
+      "apo_length": 74
+    },
+    {
+      "accession": "P10121",
+      "apo": "1FTS",
+      "holo": "5NIY",
+      "ligand": "GNP",
+      "ligand_heavy": 32,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)OP(=O)(NP(=O)(O)O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 295
+    },
+    {
+      "accession": "P10186",
+      "apo": "1LAU",
+      "holo": "2C53",
+      "ligand": "DUR",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1C(C(OC1N2C=CC(=O)NC2=O)CO)O",
+      "apo_length": 244
+    },
+    {
+      "accession": "P10282",
+      "apo": "1FUS",
+      "holo": "1FUT",
+      "ligand": "2GP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)CO)O)OP(=O)(O)O)N=C(NC2=O)N",
+      "apo_length": 106
+    },
+    {
+      "accession": "P10584",
+      "apo": "1IZ9",
+      "holo": "1BDM",
+      "ligand": "NAX",
+      "ligand_heavy": 45,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OCC4C(C(C(O4)N5C=C(CCC5O)C(=O)N)O)O)O)O)N",
+      "apo_length": 327
+    },
+    {
+      "accession": "P10586",
+      "apo": "1LAR",
+      "holo": "2YD8",
+      "ligand": "YYJ",
+      "ligand_heavy": 28,
+      "ligand_smiles": "C(C1C(C(C(O1)(COS(=O)(=O)O)O)OS(=O)(=O)O)OS(=O)(=O)O)OS(=O)(=O)O",
+      "apo_length": 575
+    },
+    {
+      "accession": "P10599",
+      "apo": "1AUC",
+      "holo": "3E3E",
+      "ligand": "P6G",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C(COCCOCCOCCOCCOCCO)O",
+      "apo_length": 105
+    },
+    {
+      "accession": "P10807",
+      "apo": "1A4U",
+      "holo": "1B14",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 254
+    },
+    {
+      "accession": "P11204",
+      "apo": "1DUN",
+      "holo": "1DUC",
+      "ligand": "DUD",
+      "ligand_heavy": 24,
+      "ligand_smiles": "C1C(C(OC1N2C=CC(=O)NC2=O)COP(=O)(O)OP(=O)(O)O)O",
+      "apo_length": 134
+    },
+    {
+      "accession": "P11215",
+      "apo": "1MF7",
+      "holo": "4XW2",
+      "ligand": "SIM",
+      "ligand_heavy": 31,
+      "ligand_smiles": "CCC(C)(C)C(=O)OC1CC(C=C2C1C(C(C=C2)C)CCC(CC(CC(=O)O)O)O)C",
+      "apo_length": 194
+    },
+    {
+      "accession": "P11362",
+      "apo": "1FGK",
+      "holo": "1AGW",
+      "ligand": "SU2",
+      "ligand_heavy": 25,
+      "ligand_smiles": "c1ccc2c(c1)C(C(=O)N2)Cc3ccc(cc3)N4CCN(CC4)C=O",
+      "apo_length": 310
+    },
+    {
+      "accession": "P11717",
+      "apo": "1E6F",
+      "holo": "6N5X",
+      "ligand": "JEF",
+      "ligand_heavy": 41,
+      "ligand_smiles": "CC(COCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCCOC)N",
+      "apo_length": 143
+    },
+    {
+      "accession": "P11904",
+      "apo": "1MWK",
+      "holo": "1MWM",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 320
+    },
+    {
+      "accession": "P11926",
+      "apo": "1D7K",
+      "holo": "2OO0",
+      "ligand": "PLP",
+      "ligand_heavy": 16,
+      "ligand_smiles": "Cc1c(c(c(cn1)COP(=O)(O)O)C=O)O",
+      "apo_length": 421
+    },
+    {
+      "accession": "P11941",
+      "apo": "1LMQ",
+      "holo": "1BB7",
+      "ligand": "GUM",
+      "ligand_heavy": 41,
+      "ligand_smiles": "CC1=CC(=O)Oc2c1ccc(c2)OC3C(C(C(C(O3)CO)OC4C(C(C(C(O4)CO)O)O)NC(=O)C)O)NC(=O)C",
+      "apo_length": 129
+    },
+    {
+      "accession": "P12318",
+      "apo": "1FCG",
+      "holo": "3RY4",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 174
+    },
+    {
+      "accession": "P12497",
+      "apo": "1A8O",
+      "holo": "1HYV",
+      "ligand": "TTA",
+      "ligand_heavy": 25,
+      "ligand_smiles": "c1ccc(cc1)[As+](c2ccccc2)(c3ccccc3)c4ccccc4",
+      "apo_length": 70
+    },
+    {
+      "accession": "P12528",
+      "apo": "1CLW",
+      "holo": "2XC1",
+      "ligand": "PE4",
+      "ligand_heavy": 24,
+      "ligand_smiles": "CCOCCOCCOCCOCCOCCOCCOCCO",
+      "apo_length": 554
+    },
+    {
+      "accession": "P12758",
+      "apo": "1K3F",
+      "holo": "1RXC",
+      "ligand": "5UD",
+      "ligand_heavy": 18,
+      "ligand_smiles": "C1=C(C(=O)NC(=O)N1C2C(C(C(O2)CO)O)O)F",
+      "apo_length": 253
+    },
+    {
+      "accession": "P12931",
+      "apo": "1FMK",
+      "holo": "1O41",
+      "ligand": "300",
+      "ligand_heavy": 15,
+      "ligand_smiles": "COc1cccc(c1OP(=O)(O)O)C=O",
+      "apo_length": 452
+    },
+    {
+      "accession": "P13000",
+      "apo": "1BYI",
+      "holo": "1A82",
+      "ligand": "ATP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 224
+    },
+    {
+      "accession": "P13051",
+      "apo": "1AKZ",
+      "holo": "2HXM",
+      "ligand": "302",
+      "ligand_heavy": 25,
+      "ligand_smiles": "c1cc(ccc1C=NOCCON=CC2=CC(=O)NC(=O)N2)C(=O)O",
+      "apo_length": 223
+    },
+    {
+      "accession": "P13254",
+      "apo": "1GC2",
+      "holo": "5X2X",
+      "ligand": "4LM",
+      "ligand_heavy": 22,
+      "ligand_smiles": "CC=C(C(=O)O)N=Cc1c(cnc(c1O)C)COP(=O)(O)O",
+      "apo_length": 398
+    },
+    {
+      "accession": "P13255",
+      "apo": "1BHJ",
+      "holo": "1XVA",
+      "ligand": "SAM",
+      "ligand_heavy": 27,
+      "ligand_smiles": "C[S+](CCC(C(=O)[O-])N)CC1C(C(C(O1)n2cnc3c2ncnc3N)O)O",
+      "apo_length": 292
+    },
+    {
+      "accession": "P13376",
+      "apo": "1B0Z",
+      "holo": "1C7R",
+      "ligand": "PA5",
+      "ligand_heavy": 15,
+      "ligand_smiles": "C(C(C(C(C(=O)O)O)O)O)OP(=O)(O)O",
+      "apo_length": 445
+    },
+    {
+      "accession": "P14061",
+      "apo": "1BHS",
+      "holo": "1A27",
+      "ligand": "EST",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CC12CCC3c4ccc(cc4CCC3C1CCC2O)O",
+      "apo_length": 327
+    },
+    {
+      "accession": "P14174",
+      "apo": "1CGQ",
+      "holo": "1GCZ",
+      "ligand": "YZ9",
+      "ligand_heavy": 17,
+      "ligand_smiles": "CCOC(=O)C1=Cc2ccc(cc2OC1=O)O",
+      "apo_length": 115
+    },
+    {
+      "accession": "P14489",
+      "apo": "1EWZ",
+      "holo": "1K6R",
+      "ligand": "MX1",
+      "ligand_heavy": 30,
+      "ligand_smiles": "COC(C1N=C(C(=C)CO1)C(=O)O)(C(=O)O)NC(=O)C(c2ccc(cc2)O)C(=O)O",
+      "apo_length": 246
+    },
+    {
+      "accession": "P14555",
+      "apo": "1BBC",
+      "holo": "1DB4",
+      "ligand": "8IN",
+      "ligand_heavy": 29,
+      "ligand_smiles": "Cc1c(c2cc(ccc2n1Cc3ccccc3)OCCCP(=O)(O)O)CC(=O)N",
+      "apo_length": 124
+    },
+    {
+      "accession": "P15454",
+      "apo": "1EX6",
+      "holo": "1EX7",
+      "ligand": "5GP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 186
+    },
+    {
+      "accession": "P15494",
+      "apo": "1BV1",
+      "holo": "4A80",
+      "ligand": "2AN",
+      "ligand_heavy": 21,
+      "ligand_smiles": "c1ccc(cc1)Nc2cccc3c2c(ccc3)S(=O)(=O)O",
+      "apo_length": 159
+    },
+    {
+      "accession": "P15531",
+      "apo": "1JXV",
+      "holo": "1UCN",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 152
+    },
+    {
+      "accession": "P15569",
+      "apo": "1LJP",
+      "holo": "2AIB",
+      "ligand": "ERG",
+      "ligand_heavy": 29,
+      "ligand_smiles": "CC(C)C(C)C=CC(C)C1CCC2C1(CCC3C2=CC=C4C3(CCC(C4)O)C)C",
+      "apo_length": 98
+    },
+    {
+      "accession": "P15570",
+      "apo": "1BEO",
+      "holo": "1BXM",
+      "ligand": "ERG",
+      "ligand_heavy": 29,
+      "ligand_smiles": "CC(C)C(C)C=CC(C)C1CCC2C1(CCC3C2=CC=C4C3(CCC(C4)O)C)C",
+      "apo_length": 98
+    },
+    {
+      "accession": "P15636",
+      "apo": "1ARB",
+      "holo": "1ARC",
+      "ligand": "TCK",
+      "ligand_heavy": 21,
+      "ligand_smiles": "Cc1ccc(cc1)S(=O)(=O)NC(CCCCN)C(=O)CCl",
+      "apo_length": 268
+    },
+    {
+      "accession": "P15879",
+      "apo": "1G24",
+      "holo": "1UZI",
+      "ligand": "V4O",
+      "ligand_heavy": 16,
+      "ligand_smiles": "[O-][V]1(=O)O[V](=O)(O[V](=O)(O[V](=O)(O1)[O-])[O-])[O-]",
+      "apo_length": 211
+    },
+    {
+      "accession": "P16088",
+      "apo": "1F7O",
+      "holo": "1F7K",
+      "ligand": "UMP",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C1C(C(OC1N2C=CC(=O)NC2=O)COP(=O)(O)O)O",
+      "apo_length": 136
+    },
+    {
+      "accession": "P16094",
+      "apo": "1AHC",
+      "holo": "1AHB",
+      "ligand": "FMP",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1nc2c(c(n1)N)[nH]nc2C3C(C(C(O3)COP(=O)(O)O)O)O",
+      "apo_length": 246
+    },
+    {
+      "accession": "P16622",
+      "apo": "1LBQ",
+      "holo": "7L78",
+      "ligand": "CHD",
+      "ligand_heavy": 29,
+      "ligand_smiles": "CC(CCC(=O)O)C1CCC2C1(C(CC3C2C(CC4C3(CCC(C4)O)C)O)O)C",
+      "apo_length": 362
+    },
+    {
+      "accession": "P17599",
+      "apo": "1AUV",
+      "holo": "1AUX",
+      "ligand": "AGS",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=S)(O)O)O)O)N",
+      "apo_length": 311
+    },
+    {
+      "accession": "P17931",
+      "apo": "1A3K",
+      "holo": "1KJR",
+      "ligand": "BEK",
+      "ligand_heavy": 15,
+      "ligand_smiles": "COc1c(c(c(c(c1F)F)C(=O)N)F)F",
+      "apo_length": 137
+    },
+    {
+      "accession": "P18031",
+      "apo": "1A5Y",
+      "holo": "1AAX",
+      "ligand": "BPM",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1cc(ccc1Cc2ccc(cc2)OP(=O)(O)O)OP(=O)(O)O",
+      "apo_length": 330
+    },
+    {
+      "accession": "P18902",
+      "apo": "1HBQ",
+      "holo": "1ERB",
+      "ligand": "ETR",
+      "ligand_heavy": 24,
+      "ligand_smiles": "CCNC(=O)C=C(C)C=CC=C(C)C=CC1=C(CCCC1(C)C)C",
+      "apo_length": 183
+    },
+    {
+      "accession": "P19080",
+      "apo": "1FNK",
+      "holo": "1COM",
+      "ligand": "PRE",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1=CC(C=CC1O)(CC(=O)C(=O)O)C(=O)O",
+      "apo_length": 127
+    },
+    {
+      "accession": "P19157",
+      "apo": "1BAY",
+      "holo": "1GLP",
+      "ligand": "GTS",
+      "ligand_heavy": 23,
+      "ligand_smiles": "C(CC(=O)NC(CS(=O)(=O)O)C(=O)NCC(=O)O)C(C(=O)O)N",
+      "apo_length": 209
+    },
+    {
+      "accession": "P19491",
+      "apo": "1FTO",
+      "holo": "1FTK",
+      "ligand": "KAI",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=C)C1CNC(C1CC(=O)O)C(=O)O",
+      "apo_length": 263
+    },
+    {
+      "accession": "P19793",
+      "apo": "1G1U",
+      "holo": "1FBY",
+      "ligand": "9CR",
+      "ligand_heavy": 22,
+      "ligand_smiles": "CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CC(=O)O)C)C",
+      "apo_length": 238
+    },
+    {
+      "accession": "P19821",
+      "apo": "1KTQ",
+      "holo": "1QSS",
+      "ligand": "DG3",
+      "ligand_heavy": 30,
+      "ligand_smiles": "c1nc2c(n1C3CCC(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)N=C(NC2=O)N",
+      "apo_length": 543
+    },
+    {
+      "accession": "P19909",
+      "apo": "12LO",
+      "holo": "10DV",
+      "ligand": "7YY",
+      "ligand_heavy": 37,
+      "ligand_smiles": "Cn1cc2cc(c(cc2n1)Cl)NC3=NC(=O)N(C(=O)N3Cc4cc(c(cc4F)F)F)Cc5ncn(n5)C",
+      "apo_length": 56
+    },
+    {
+      "accession": "P20701",
+      "apo": "1MQA",
+      "holo": "1RD4",
+      "ligand": "L08",
+      "ligand_heavy": 34,
+      "ligand_smiles": "CCOc1ccccc1Sc2ccc(cc2[N+](=O)[O-])c3ccnc(c3)N4CCN(CC4)C(=O)C",
+      "apo_length": 180
+    },
+    {
+      "accession": "P20974",
+      "apo": "1GY0",
+      "holo": "1OG1",
+      "ligand": "TAD",
+      "ligand_heavy": 43,
+      "ligand_smiles": "c1c(nc(s1)C2C(C(C(O2)COP(=O)(CP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)O)C(=O)N",
+      "apo_length": 226
+    },
+    {
+      "accession": "P21674",
+      "apo": "1LR9",
+      "holo": "1LR8",
+      "ligand": "IHS",
+      "ligand_heavy": 36,
+      "ligand_smiles": "C1(C(C(C(C(C1OS(=O)(=O)O)OS(=O)(=O)O)OS(=O)(=O)O)OS(=O)(=O)O)OS(=O)(=O)O)OS(=O)(=O)O",
+      "apo_length": 74
+    },
+    {
+      "accession": "P21856",
+      "apo": "1GND",
+      "holo": "1LV0",
+      "ligand": "GER",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CC=C(C)CCC=C(C)CCC=C(C)CCC=C(C)C",
+      "apo_length": 447
+    },
+    {
+      "accession": "P22073",
+      "apo": "1BGA",
+      "holo": "1E4I",
+      "ligand": "NFG",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1cc(c(cc1[N+](=O)[O-])[N+](=O)[O-])OC2C(C(C(C(O2)CO)O)O)F",
+      "apo_length": 447
+    },
+    {
+      "accession": "P22535",
+      "apo": "1CJD",
+      "holo": "7OOK",
+      "ligand": "Z80",
+      "ligand_heavy": 21,
+      "ligand_smiles": "CN(C)CCCN1c2ccccc2Sc3c1cc(cc3)Cl",
+      "apo_length": 394
+    },
+    {
+      "accession": "P22629",
+      "apo": "1KFF",
+      "holo": "1DF8",
+      "ligand": "BTN",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1C2C(C(S1)CCCCC(=O)O)NC(=O)N2",
+      "apo_length": 127
+    },
+    {
+      "accession": "P22887",
+      "apo": "1HLW",
+      "holo": "1B4S",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 155
+    },
+    {
+      "accession": "P23202",
+      "apo": "1G6W",
+      "holo": "1K0B",
+      "ligand": "GSH",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C(CC(=O)NC(CS)C(=O)NCC(=O)O)C(C(=O)O)N",
+      "apo_length": 261
+    },
+    {
+      "accession": "P23472",
+      "apo": "1HVQ",
+      "holo": "1LLO",
+      "ligand": "AMI",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CN(C)C1=NC2C(C(C(C2O1)CO)O)O",
+      "apo_length": 273
+    },
+    {
+      "accession": "P23540",
+      "apo": "1BK7",
+      "holo": "1J1F",
+      "ligand": "5GP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 190
+    },
+    {
+      "accession": "P24058",
+      "apo": "1AUW",
+      "holo": "1DCN",
+      "ligand": "AS1",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C(CC(C(=O)O)N)CN=C(N)NC(CC(=O)O)C(=O)O",
+      "apo_length": 468
+    },
+    {
+      "accession": "P24476",
+      "apo": "1LP8",
+      "holo": "1LPC",
+      "ligand": "CMP",
+      "ligand_heavy": 22,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C4C(O3)COP(=O)(O4)O)O)N",
+      "apo_length": 254
+    },
+    {
+      "accession": "P24941",
+      "apo": "1HCL",
+      "holo": "13GK",
+      "ligand": "A1DFY",
+      "ligand_heavy": 38,
+      "ligand_smiles": "CS(=O)(=O)N1CCC(CC1)Nc2ncc(c(n2)c3cn(cn3)c4ccc(cc4Cl)CN5CCC5)C(F)(F)F",
+      "apo_length": 298
+    },
+    {
+      "accession": "P25054",
+      "apo": "1M5I",
+      "holo": "8GSJ",
+      "ligand": "NAL",
+      "ligand_heavy": 16,
+      "ligand_smiles": "c1ccc2cc(ccc2c1)CC(C(=O)O)N",
+      "apo_length": 125
+    },
+    {
+      "accession": "P25774",
+      "apo": "1GLO",
+      "holo": "1MS6",
+      "ligand": "BLN",
+      "ligand_heavy": 29,
+      "ligand_smiles": "CC(C)CC(C(=O)NC(COCc1ccccc1)C#N)NC(=O)N2CCOCC2",
+      "apo_length": 217
+    },
+    {
+      "accession": "P26281",
+      "apo": "1HKA",
+      "holo": "1EQM",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 158
+    },
+    {
+      "accession": "P26663",
+      "apo": "1C2P",
+      "holo": "1GX5",
+      "ligand": "GTP",
+      "ligand_heavy": 32,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 576
+    },
+    {
+      "accession": "P27000",
+      "apo": "1GLN",
+      "holo": "1J09",
+      "ligand": "ATP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 468
+    },
+    {
+      "accession": "P27115",
+      "apo": "1FO9",
+      "holo": "1FOA",
+      "ligand": "UD1",
+      "ligand_heavy": 39,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1OP(=O)(O)OP(=O)(O)OCC2C(C(C(O2)N3C=CC(=O)NC3=O)O)O)CO)O)O",
+      "apo_length": 348
+    },
+    {
+      "accession": "P27694",
+      "apo": "1FGU",
+      "holo": "4IJH",
+      "ligand": "1EJ",
+      "ligand_heavy": 26,
+      "ligand_smiles": "c1cc(ccc1c2nnc(n2c3ccc4c(c3)sc(c4Cl)C(=O)O)S)F",
+      "apo_length": 252
+    },
+    {
+      "accession": "P28012",
+      "apo": "1EYP",
+      "holo": "1EYQ",
+      "ligand": "NAR",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1cc(ccc1C2CC(=O)c3c(cc(cc3O2)O)O)O",
+      "apo_length": 222
+    },
+    {
+      "accession": "P28523",
+      "apo": "1JAM",
+      "holo": "1DAW",
+      "ligand": "ANP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(NP(=O)(O)O)O)O)O)N",
+      "apo_length": 332
+    },
+    {
+      "accession": "P28650",
+      "apo": "1J4B",
+      "holo": "1IWE",
+      "ligand": "IMP",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)O)O)O)N=CNC2=O",
+      "apo_length": 457
+    },
+    {
+      "accession": "P29208",
+      "apo": "1FHU",
+      "holo": "1FHV",
+      "ligand": "OSB",
+      "ligand_heavy": 16,
+      "ligand_smiles": "c1ccc(c(c1)C(=O)CCC(=O)O)C(=O)O",
+      "apo_length": 320
+    },
+    {
+      "accession": "P29218",
+      "apo": "1IMF",
+      "holo": "1AWB",
+      "ligand": "IPD",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1(C(C(C(C(C1O)O)OP(=O)([O-])[O-])O)O)O",
+      "apo_length": 277
+    },
+    {
+      "accession": "P29241",
+      "apo": "1LBE",
+      "holo": "3I9K",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 258
+    },
+    {
+      "accession": "P29717",
+      "apo": "1CZ1",
+      "holo": "2PB1",
+      "ligand": "NFG",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1cc(c(cc1[N+](=O)[O-])[N+](=O)[O-])OC2C(C(C(C(O2)CO)O)O)F",
+      "apo_length": 394
+    },
+    {
+      "accession": "P29965",
+      "apo": "1ALY",
+      "holo": "3LKJ",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 146
+    },
+    {
+      "accession": "P30046",
+      "apo": "1DPT",
+      "holo": "6C5F",
+      "ligand": "7L9",
+      "ligand_heavy": 21,
+      "ligand_smiles": "c1cc(cc(c1)C(=O)O)c2cc(ncc2C(=O)O)C(=O)O",
+      "apo_length": 117
+    },
+    {
+      "accession": "P30074",
+      "apo": "1BI5",
+      "holo": "1CGK",
+      "ligand": "NAR",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1cc(ccc1C2CC(=O)c3c(cc(cc3O2)O)O)O",
+      "apo_length": 389
+    },
+    {
+      "accession": "P30907",
+      "apo": "10PQ",
+      "holo": "9PXQ",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 452
+    },
+    {
+      "accession": "P30967",
+      "apo": "1LTU",
+      "holo": "1LTZ",
+      "ligand": "HBI",
+      "ligand_heavy": 17,
+      "ligand_smiles": "CC(C(C1=NC2=C(NC1)N=C(NC2=O)N)O)O",
+      "apo_length": 297
+    },
+    {
+      "accession": "P31016",
+      "apo": "1BFE",
+      "holo": "1JXM",
+      "ligand": "5GP",
+      "ligand_heavy": 24,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 119
+    },
+    {
+      "accession": "P31751",
+      "apo": "1GZK",
+      "holo": "3D0E",
+      "ligand": "G93",
+      "ligand_heavy": 31,
+      "ligand_smiles": "CCn1c2c(cnc(c2nc1c3c(non3)N)C#CC(C)(C)O)OCC4CCCNC4",
+      "apo_length": 315
+    },
+    {
+      "accession": "P32396",
+      "apo": "1AK1",
+      "holo": "1C1H",
+      "ligand": "MMP",
+      "ligand_heavy": 43,
+      "ligand_smiles": "CCc1c(c2cc3nc(cc4c(c(c([nH]4)cc5nc(cc1n2C)C(=C5CC)C)C)CCC(=O)O)C(=C3C)CCC(=O)O)C",
+      "apo_length": 310
+    },
+    {
+      "accession": "P32455",
+      "apo": "1DG3",
+      "holo": "1F5N",
+      "ligand": "GNP",
+      "ligand_heavy": 32,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)OP(=O)(NP(=O)(O)O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 592
+    },
+    {
+      "accession": "P32557",
+      "apo": "1BED",
+      "holo": "7LUI",
+      "ligand": "TCH",
+      "ligand_heavy": 35,
+      "ligand_smiles": "CC(CCC(=O)NCCS(=O)(=O)O)C1CCC2C1(C(CC3C2C(CC4C3(CCC(C4)O)C)O)O)C",
+      "apo_length": 181
+    },
+    {
+      "accession": "P32890",
+      "apo": "1LT5",
+      "holo": "1EEF",
+      "ligand": "I06",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1ccc(cc1)CCN2C(=O)c3ccccc3C(=O)N2",
+      "apo_length": 103
+    },
+    {
+      "accession": "P36217",
+      "apo": "1ENX",
+      "holo": "1RED",
+      "ligand": "C5X",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1C(O1)CCCOC2C(C(C(CO2)O)O)O",
+      "apo_length": 190
+    },
+    {
+      "accession": "P36924",
+      "apo": "1CQY",
+      "holo": "1J11",
+      "ligand": "EPG",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C1C(O1)COC2C(C(C(C(O2)CO)O)O)O",
+      "apo_length": 99
+    },
+    {
+      "accession": "P39476",
+      "apo": "1BNZ",
+      "holo": "5B0I",
+      "ligand": "BOG",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CCCCCCCCOC1C(C(C(C(O1)CO)O)O)O",
+      "apo_length": 64
+    },
+    {
+      "accession": "P39593",
+      "apo": "1EKQ",
+      "holo": "1ESQ",
+      "ligand": "ATP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 272
+    },
+    {
+      "accession": "P39594",
+      "apo": "1G4E",
+      "holo": "1G4P",
+      "ligand": "FQP",
+      "ligand_heavy": 21,
+      "ligand_smiles": "c1c(c(nc(n1)C(F)(F)F)N)COP(=O)(O)OP(=O)(O)O",
+      "apo_length": 227
+    },
+    {
+      "accession": "P41240",
+      "apo": "1CSK",
+      "holo": "1BYG",
+      "ligand": "STU",
+      "ligand_heavy": 35,
+      "ligand_smiles": "CC12C(C(CC(O1)n3c4ccccc4c5c3c6n2c7ccccc7c6c8c5C(=O)NC8)NC)OC",
+      "apo_length": 71
+    },
+    {
+      "accession": "P42216",
+      "apo": "1H7E",
+      "holo": "1H7F",
+      "ligand": "C5P",
+      "ligand_heavy": 21,
+      "ligand_smiles": "C1=CN(C(=O)N=C1N)C2C(C(C(O2)COP(=O)(O)O)O)O",
+      "apo_length": 245
+    },
+    {
+      "accession": "P43577",
+      "apo": "1I21",
+      "holo": "1I1D",
+      "ligand": "16G",
+      "ligand_heavy": 19,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)COP(=O)(O)O)O)O",
+      "apo_length": 159
+    },
+    {
+      "accession": "P44539",
+      "apo": "1F6P",
+      "holo": "1F73",
+      "ligand": "HMN",
+      "ligand_heavy": 21,
+      "ligand_smiles": "CC(=O)NC(C(CC(C(=O)O)O)O)C(C(C(CO)O)O)O",
+      "apo_length": 293
+    },
+    {
+      "accession": "P45568",
+      "apo": "1K5H",
+      "holo": "1T1R",
+      "ligand": "IMB",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1ccc2c(c1)ccnc2NC(P(=O)(O)O)P(=O)(O)O",
+      "apo_length": 398
+    },
+    {
+      "accession": "P46107",
+      "apo": "1AUG",
+      "holo": "3RO0",
+      "ligand": "TPT",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C1=CC=[N]2C(=C1)C3=CC=CC4=[N]3[Pt+]2([N]5=C4C=CC=C5)Cl",
+      "apo_length": 215
+    },
+    {
+      "accession": "P46844",
+      "apo": "1GCU",
+      "holo": "1LC3",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 295
+    },
+    {
+      "accession": "P46925",
+      "apo": "1LF4",
+      "holo": "1LEE",
+      "ligand": "R36",
+      "ligand_heavy": 39,
+      "ligand_smiles": "Cc1cccc(c1OCC(=O)NC(Cc2ccccc2)C(CC(CC(C)C)NC(=O)c3cccc(c3)N)O)C",
+      "apo_length": 331
+    },
+    {
+      "accession": "P47929",
+      "apo": "1BKZ",
+      "holo": "28RL",
+      "ligand": "A1JZ9",
+      "ligand_heavy": 27,
+      "ligand_smiles": "COc1ccc(cc1)OC2C(C(C(C(O2)CO)O)OCc3ccccc3)O",
+      "apo_length": 135
+    },
+    {
+      "accession": "P48736",
+      "apo": "1E8Y",
+      "holo": "1E8Z",
+      "ligand": "STU",
+      "ligand_heavy": 35,
+      "ligand_smiles": "CC12C(C(CC(O1)n3c4ccccc4c5c3c6n2c7ccccc7c6c8c5C(=O)NC8)NC)OC",
+      "apo_length": 966
+    },
+    {
+      "accession": "P49235",
+      "apo": "1E1E",
+      "holo": "1E4N",
+      "ligand": "HBO",
+      "ligand_heavy": 15,
+      "ligand_smiles": "COc1ccc2c(c1)OC(C(=O)N2O)O",
+      "apo_length": 512
+    },
+    {
+      "accession": "P49333",
+      "apo": "1DCF",
+      "holo": "4PL9",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 136
+    },
+    {
+      "accession": "P49435",
+      "apo": "1G2Q",
+      "holo": "5VJN",
+      "ligand": "IR8",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C(C1C(C(C(N1)COP(=O)(O)O)O)O)OP(=O)(O)O",
+      "apo_length": 187
+    },
+    {
+      "accession": "P49773",
+      "apo": "1KPC",
+      "holo": "1AV5",
+      "ligand": "AP2",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(CP(=O)(O)O)O)O)O)N",
+      "apo_length": 126
+    },
+    {
+      "accession": "P50389",
+      "apo": "1JDU",
+      "holo": "1JDT",
+      "ligand": "MTA",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CSCC1C(C(C(O1)n2cnc3c2ncnc3N)O)O",
+      "apo_length": 236
+    },
+    {
+      "accession": "P50870",
+      "apo": "1KK6",
+      "holo": "3DHO",
+      "ligand": "B2M",
+      "ligand_heavy": 26,
+      "ligand_smiles": "Cc1cc(c2cc(ccc2n1)Br)C(=O)NN=Cc3cc(cc(c3O)Cl)Cl",
+      "apo_length": 209
+    },
+    {
+      "accession": "P52061",
+      "apo": "1K7K",
+      "holo": "2PYU",
+      "ligand": "IMP",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)O)O)O)N=CNC2=O",
+      "apo_length": 221
+    },
+    {
+      "accession": "P52293",
+      "apo": "1IAL",
+      "holo": "4U54",
+      "ligand": "3C5",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CNCc1cccc(c1)c2cccnc2",
+      "apo_length": 453
+    },
+    {
+      "accession": "P52663",
+      "apo": "1BUE",
+      "holo": "1BUL",
+      "ligand": "AP3",
+      "ligand_heavy": 18,
+      "ligand_smiles": "CC1(C(NC(S1)C(C(=O)O)C(C)(C)O)C(=O)O)C",
+      "apo_length": 265
+    },
+    {
+      "accession": "P52682",
+      "apo": "1DY6",
+      "holo": "9IL7",
+      "ligand": "A1L2O",
+      "ligand_heavy": 43,
+      "ligand_smiles": "CCON=C(c1nc(sn1)NP(=O)(O)O)C(=O)NC(C=O)C2NC(=C(CS2)Sc3nc(cs3)c4cc[n+](cc4)C)C(=O)O",
+      "apo_length": 267
+    },
+    {
+      "accession": "P52778",
+      "apo": "1ICX",
+      "holo": "4RYV",
+      "ligand": "ZEA",
+      "ligand_heavy": 16,
+      "ligand_smiles": "CC(=CCNc1c2c([nH]cn2)ncn1)CO",
+      "apo_length": 155
+    },
+    {
+      "accession": "P53355",
+      "apo": "1JKS",
+      "holo": "1IG1",
+      "ligand": "ANP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(NP(=O)(O)O)O)O)O)N",
+      "apo_length": 294
+    },
+    {
+      "accession": "P54278",
+      "apo": "1H7S",
+      "holo": "7RCI",
+      "ligand": "ATP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 365
+    },
+    {
+      "accession": "P56221",
+      "apo": "1IDP",
+      "holo": "2STD",
+      "ligand": "CRP",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CCC1(C(C1(Cl)Cl)C)C(=O)NC(C)c2ccc(cc2)Cl",
+      "apo_length": 172
+    },
+    {
+      "accession": "P56649",
+      "apo": "1CRW",
+      "holo": "1DSS",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 333
+    },
+    {
+      "accession": "P56740",
+      "apo": "1DHN",
+      "holo": "1RRI",
+      "ligand": "A45",
+      "ligand_heavy": 20,
+      "ligand_smiles": "c1cc(cc(c1)n2nc3c(n2)nc(nc3O)N)C(=O)O",
+      "apo_length": 121
+    },
+    {
+      "accession": "P59071",
+      "apo": "1CL5",
+      "holo": "1FV0",
+      "ligand": "9AR",
+      "ligand_heavy": 26,
+      "ligand_smiles": "COc1c(ccc2c1cc(c3c2c4c(cc3C(=O)O)OCO4)[N+](=O)[O-])O",
+      "apo_length": 121
+    },
+    {
+      "accession": "P59666",
+      "apo": "1DFN",
+      "holo": "1ZMH",
+      "ligand": "P6G",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C(COCCOCCOCCOCCOCCO)O",
+      "apo_length": 30
+    },
+    {
+      "accession": "P60327",
+      "apo": "1ERZ",
+      "holo": "1UF8",
+      "ligand": "ING",
+      "ligand_heavy": 15,
+      "ligand_smiles": "c1ccc(cc1)CC(C(=O)O)NC(=O)N",
+      "apo_length": 303
+    },
+    {
+      "accession": "P60568",
+      "apo": "1M4C",
+      "holo": "1M48",
+      "ligand": "FRG",
+      "ligand_heavy": 33,
+      "ligand_smiles": "[H]N=C(N)N1CCCC(C1)CC(=O)NC(Cc2ccc(cc2)C#Cc3ccccc3)C(=O)OC",
+      "apo_length": 133
+    },
+    {
+      "accession": "P61459",
+      "apo": "1DCO",
+      "holo": "1DCP",
+      "ligand": "HBI",
+      "ligand_heavy": 17,
+      "ligand_smiles": "CC(C(C1=NC2=C(NC1)N=C(NC2=O)N)O)O",
+      "apo_length": 104
+    },
+    {
+      "accession": "P61823",
+      "apo": "1AFU",
+      "holo": "1AFK",
+      "ligand": "PAP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)OP(=O)(O)O)O)N",
+      "apo_length": 124
+    },
+    {
+      "accession": "P62593",
+      "apo": "1CK3",
+      "holo": "1AXB",
+      "ligand": "FOS",
+      "ligand_heavy": 16,
+      "ligand_smiles": "c1ccc(cc1)COC(=O)NCP(=O)(O)O",
+      "apo_length": 263
+    },
+    {
+      "accession": "P77173",
+      "apo": "1F46",
+      "holo": "1S1J",
+      "ligand": "IQZ",
+      "ligand_heavy": 18,
+      "ligand_smiles": "c1ccc2c(c1)c3c([nH]2)C4CCCCN4CC3=O",
+      "apo_length": 140
+    },
+    {
+      "accession": "P80702",
+      "apo": "1FJH",
+      "holo": "1FK8",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 257
+    },
+    {
+      "accession": "P81245",
+      "apo": "1A3Y",
+      "holo": "1DZM",
+      "ligand": "BZM",
+      "ligand_heavy": 16,
+      "ligand_smiles": "c1ccc(cc1)COC(=O)c2ccccc2",
+      "apo_length": 149
+    },
+    {
+      "accession": "P82980",
+      "apo": "1GGL",
+      "holo": "6E5W",
+      "ligand": "HVD",
+      "ligand_heavy": 23,
+      "ligand_smiles": "CCCCCc1cc(cc(c1C2C=C(CCC2C(=C)C)C)O)O",
+      "apo_length": 134
+    },
+    {
+      "accession": "P94368",
+      "apo": "1KYH",
+      "holo": "3RPH",
+      "ligand": "AMP",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)O)O)O)N",
+      "apo_length": 276
+    },
+    {
+      "accession": "P9WQN9",
+      "apo": "1DQZ",
+      "holo": "1VA5",
+      "ligand": "SOG",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CCCCCCCCSC1C(C(C(C(O1)CO)O)O)O",
+      "apo_length": 280
+    },
+    {
+      "accession": "Q02078",
+      "apo": "1EGW",
+      "holo": "3MU6",
+      "ligand": "BXL",
+      "ligand_heavy": 25,
+      "ligand_smiles": "c1ccc(cc1)NC(=O)CC=CCCCC(=O)Nc2ccccc2N",
+      "apo_length": 77
+    },
+    {
+      "accession": "Q02763",
+      "apo": "1FVR",
+      "holo": "2OO8",
+      "ligand": "RAJ",
+      "ligand_heavy": 39,
+      "ligand_smiles": "Cc1ccc(cc1Nc2c(cccn2)c3ccncn3)C(=O)Nc4cc(cc(c4)C(F)(F)F)CCCN(C)C",
+      "apo_length": 327
+    },
+    {
+      "accession": "Q02834",
+      "apo": "1EUR",
+      "holo": "1EUS",
+      "ligand": "DAN",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CC(=O)NC1C(C=C(OC1C(C(CO)O)O)C(=O)O)O",
+      "apo_length": 365
+    },
+    {
+      "accession": "Q03137",
+      "apo": "1B0X",
+      "holo": "2XYU",
+      "ligand": "Q9G",
+      "ligand_heavy": 22,
+      "ligand_smiles": "Cc1ccc(cc1c2c3c(c4c(n[nH]c4n2)N)CCCC3)F",
+      "apo_length": 94
+    },
+    {
+      "accession": "Q03555",
+      "apo": "1IHC",
+      "holo": "5ERR",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 188
+    },
+    {
+      "accession": "Q04049",
+      "apo": "1JIH",
+      "holo": "2WTF",
+      "ligand": "DTP",
+      "ligand_heavy": 30,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3CC(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)N",
+      "apo_length": 513
+    },
+    {
+      "accession": "Q04207",
+      "apo": "1BFT",
+      "holo": "9BDW",
+      "ligand": "BOG",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CCCCCCCCOC1C(C(C(C(O1)CO)O)O)O",
+      "apo_length": 101
+    },
+    {
+      "accession": "Q05128",
+      "apo": "1H2C",
+      "holo": "7JZJ",
+      "ligand": "1PE",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C(COCCOCCOCCOCCO)O",
+      "apo_length": 140
+    },
+    {
+      "accession": "Q05193",
+      "apo": "1DYN",
+      "holo": "2X2E",
+      "ligand": "GDP",
+      "ligand_heavy": 28,
+      "ligand_smiles": "c1nc2c(n1C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N=C(NC2=O)N",
+      "apo_length": 125
+    },
+    {
+      "accession": "Q06187",
+      "apo": "1K2P",
+      "holo": "1B55",
+      "ligand": "4IP",
+      "ligand_heavy": 28,
+      "ligand_smiles": "C1(C(C(C(C(C1OP(=O)(O)O)OP(=O)(O)O)OP(=O)(O)O)O)OP(=O)(O)O)O",
+      "apo_length": 263
+    },
+    {
+      "accession": "Q07817",
+      "apo": "1MAZ",
+      "holo": "3SPF",
+      "ligand": "B50",
+      "ligand_heavy": 37,
+      "ligand_smiles": "CN1CCN(CC1)CCCNC(=O)c2c(c(cn2CCC(CO)O)c3ccc(cc3)Cl)c4ccccc4",
+      "apo_length": 221
+    },
+    {
+      "accession": "Q07889",
+      "apo": "1DBH",
+      "holo": "5OVE",
+      "ligand": "AXE",
+      "ligand_heavy": 27,
+      "ligand_smiles": "CC(c1cccc2c1cccc2)Nc3c4cc(c(cc4ncn3)OC)OC",
+      "apo_length": 354
+    },
+    {
+      "accession": "Q09734",
+      "apo": "1JVW",
+      "holo": "8BK4",
+      "ligand": "WRL",
+      "ligand_heavy": 32,
+      "ligand_smiles": "CC(c1ccccn1)N2CC(C3CCCC(C2=O)N3S(=O)(=O)c4cc(cc(c4)Cl)Cl)CO",
+      "apo_length": 167
+    },
+    {
+      "accession": "Q13231",
+      "apo": "1LQ0",
+      "holo": "1HKK",
+      "ligand": "AMI",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CN(C)C1=NC2C(C(C(C2O1)CO)O)O",
+      "apo_length": 365
+    },
+    {
+      "accession": "Q13477",
+      "apo": "1GSM",
+      "holo": "1BQS",
+      "ligand": "NAG",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)O)O",
+      "apo_length": 210
+    },
+    {
+      "accession": "Q15149",
+      "apo": "1MB8",
+      "holo": "5J1G",
+      "ligand": "1PE",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C(COCCOCCOCCOCCO)O",
+      "apo_length": 243
+    },
+    {
+      "accession": "Q15661",
+      "apo": "1LTO",
+      "holo": "2ZEB",
+      "ligand": "11M",
+      "ligand_heavy": 29,
+      "ligand_smiles": "CSc1c2ccccc2c(s1)C(=O)N3CCC4(CC3)COc5c4cc(cc5)CN",
+      "apo_length": 245
+    },
+    {
+      "accession": "Q16637",
+      "apo": "1MHN",
+      "holo": "7W2P",
+      "ligand": "8AI",
+      "ligand_heavy": 21,
+      "ligand_smiles": "c1cc(ccc1CN2C3=C(CCC3)C(=N)C4=C2CCC4)F",
+      "apo_length": 59
+    },
+    {
+      "accession": "Q16836",
+      "apo": "1F14",
+      "holo": "1F0Y",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 310
+    },
+    {
+      "accession": "Q26966",
+      "apo": "1MS9",
+      "holo": "1MS0",
+      "ligand": "DAN",
+      "ligand_heavy": 20,
+      "ligand_smiles": "CC(=O)NC1C(C=C(OC1C(C(CO)O)O)C(=O)O)O",
+      "apo_length": 648
+    },
+    {
+      "accession": "Q27743",
+      "apo": "1CEQ",
+      "holo": "1CET",
+      "ligand": "CLQ",
+      "ligand_heavy": 22,
+      "ligand_smiles": "CCN(CC)CCCC(C)Nc1ccnc2c1ccc(c2)Cl",
+      "apo_length": 316
+    },
+    {
+      "accession": "Q2RSB2",
+      "apo": "1L7D",
+      "holo": "1F8G",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 384
+    },
+    {
+      "accession": "Q46041",
+      "apo": "1FR1",
+      "holo": "1FR6",
+      "ligand": "AZR",
+      "ligand_heavy": 28,
+      "ligand_smiles": "CC(C(C=O)NC(=O)C(=NOC(C)(C)C(=O)O)c1csc(n1)N)NS(=O)(=O)O",
+      "apo_length": 361
+    },
+    {
+      "accession": "Q46389",
+      "apo": "1F6Y",
+      "holo": "2E7F",
+      "ligand": "C2F",
+      "ligand_heavy": 33,
+      "ligand_smiles": "CN1C(CNC2=C1C(=O)NC(=N2)N)CNc3ccc(cc3)C(=O)NC(CCC(=O)O)C(=O)O",
+      "apo_length": 262
+    },
+    {
+      "accession": "Q46822",
+      "apo": "1HZT",
+      "holo": "1NFZ",
+      "ligand": "EIP",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CC(CCOP(=O)(O)OP(=O)(O)O)CO",
+      "apo_length": 190
+    },
+    {
+      "accession": "Q54276",
+      "apo": "1E15",
+      "holo": "1E6R",
+      "ligand": "AMI",
+      "ligand_heavy": 15,
+      "ligand_smiles": "CN(C)C1=NC2C(C(C(C2O1)CO)O)O",
+      "apo_length": 499
+    },
+    {
+      "accession": "Q54436",
+      "apo": "1FE6",
+      "holo": "1YBK",
+      "ligand": "BEQ",
+      "ligand_heavy": 24,
+      "ligand_smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]",
+      "apo_length": 52
+    },
+    {
+      "accession": "Q54873",
+      "apo": "1LXK",
+      "holo": "1W3Y",
+      "ligand": "PVC",
+      "ligand_heavy": 30,
+      "ligand_smiles": "CCCCCCCCCCCCCCCC(=O)OCC(C(C(=C(C(=O)O)O)O)O)O",
+      "apo_length": 721
+    },
+    {
+      "accession": "Q55418",
+      "apo": "1MI8",
+      "holo": "6FRG",
+      "ligand": "1PE",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C(COCCOCCOCCOCCO)O",
+      "apo_length": 158
+    },
+    {
+      "accession": "Q57679",
+      "apo": "1B78",
+      "holo": "2MJP",
+      "ligand": "ANP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(NP(=O)(O)O)O)O)O)N",
+      "apo_length": 193
+    },
+    {
+      "accession": "Q58504",
+      "apo": "1FWL",
+      "holo": "1FWK",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 296
+    },
+    {
+      "accession": "Q5SIY4",
+      "apo": "1DR0",
+      "holo": "1HEX",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 346
+    },
+    {
+      "accession": "Q61091",
+      "apo": "1IJY",
+      "holo": "6TFB",
+      "ligand": "N6W",
+      "ligand_heavy": 18,
+      "ligand_smiles": "c1ccc2c(c1)C=Cc3ccccc3N2C(=O)N",
+      "apo_length": 130
+    },
+    {
+      "accession": "Q61830",
+      "apo": "1FWV",
+      "holo": "1DQO",
+      "ligand": "ASG",
+      "ligand_heavy": 19,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1O)CO)OS(=O)(=O)O)O",
+      "apo_length": 134
+    },
+    {
+      "accession": "Q63537",
+      "apo": "1I7N",
+      "holo": "1I7L",
+      "ligand": "ATP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 309
+    },
+    {
+      "accession": "Q8DPI6",
+      "apo": "1JYK",
+      "holo": "1JYL",
+      "ligand": "CDC",
+      "ligand_heavy": 31,
+      "ligand_smiles": "C[N+](C)(C)CCOP(=O)([O-])OP(=O)(O)OCC1C(C(C(O1)N2C=CC(=NC2=O)N)O)O",
+      "apo_length": 254
+    },
+    {
+      "accession": "Q8DR49",
+      "apo": "1K47",
+      "holo": "3GON",
+      "ligand": "ANP",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(NP(=O)(O)O)O)O)O)N",
+      "apo_length": 337
+    },
+    {
+      "accession": "Q8RQP5",
+      "apo": "1IV1",
+      "holo": "1IV2",
+      "ligand": "CDP",
+      "ligand_heavy": 25,
+      "ligand_smiles": "C1=CN(C(=O)N=C1N)C2C(C(C(O2)COP(=O)(O)OP(=O)(O)O)O)O",
+      "apo_length": 152
+    },
+    {
+      "accession": "Q8UVG6",
+      "apo": "1KQX",
+      "holo": "1KQW",
+      "ligand": "RTL",
+      "ligand_heavy": 21,
+      "ligand_smiles": "CC1=C(C(CCC1)(C)C)C=CC(=CC=CC(=CCO)C)C",
+      "apo_length": 134
+    },
+    {
+      "accession": "Q8VP84",
+      "apo": "1KHD",
+      "holo": "1KGZ",
+      "ligand": "PRP",
+      "ligand_heavy": 22,
+      "ligand_smiles": "C(C1C(C(C(O1)OP(=O)(O)OP(=O)(O)O)O)O)OP(=O)(O)O",
+      "apo_length": 345
+    },
+    {
+      "accession": "Q8WTS6",
+      "apo": "1MUF",
+      "holo": "1N6A",
+      "ligand": "SAM",
+      "ligand_heavy": 27,
+      "ligand_smiles": "C[S+](CCC(C(=O)[O-])N)CC1C(C(C(O1)n2cnc3c2ncnc3N)O)O",
+      "apo_length": 257
+    },
+    {
+      "accession": "Q8WZ42",
+      "apo": "1G1C",
+      "holo": "2Y9R",
+      "ligand": "12P",
+      "ligand_heavy": 37,
+      "ligand_smiles": "C(COCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)O",
+      "apo_length": 99
+    },
+    {
+      "accession": "Q92876",
+      "apo": "1GVL",
+      "holo": "3VFE",
+      "ligand": "0HL",
+      "ligand_heavy": 37,
+      "ligand_smiles": "COc1ccc2ccc(cc2c1)S(=O)(=O)N(Cc3ccsc3)C4CCN(C4=O)Cc5cc(sc5)C(=N)N",
+      "apo_length": 223
+    },
+    {
+      "accession": "Q93K97",
+      "apo": "1G0S",
+      "holo": "1G9Q",
+      "ligand": "APR",
+      "ligand_heavy": 36,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OCC4C(C(C(O4)O)O)O)O)O)N",
+      "apo_length": 209
+    },
+    {
+      "accession": "Q96EP1",
+      "apo": "1LGQ",
+      "holo": "2XOC",
+      "ligand": "ADP",
+      "ligand_heavy": 27,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "apo_length": 112
+    },
+    {
+      "accession": "Q96R05",
+      "apo": "1LPJ",
+      "holo": "6E6K",
+      "ligand": "HVD",
+      "ligand_heavy": 23,
+      "ligand_smiles": "CCCCCc1cc(cc(c1C2C=C(CCC2C(=C)C)C)O)O",
+      "apo_length": 133
+    },
+    {
+      "accession": "Q97R46",
+      "apo": "1G95",
+      "holo": "1G97",
+      "ligand": "UD1",
+      "ligand_heavy": 39,
+      "ligand_smiles": "CC(=O)NC1C(C(C(OC1OP(=O)(O)OP(=O)(O)OCC2C(C(C(O2)N3C=CC(=O)NC3=O)O)O)CO)O)O",
+      "apo_length": 459
+    },
+    {
+      "accession": "Q99497",
+      "apo": "1J42",
+      "holo": "3CZ9",
+      "ligand": "P4C",
+      "ligand_heavy": 22,
+      "ligand_smiles": "C(COCCOCCOCCOCCOCCOCC=O)O",
+      "apo_length": 189
+    },
+    {
+      "accession": "Q9HAN9",
+      "apo": "1KKU",
+      "holo": "1KQN",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 279
+    },
+    {
+      "accession": "Q9N1E2",
+      "apo": "1HM5",
+      "holo": "1DQR",
+      "ligand": "6PG",
+      "ligand_heavy": 17,
+      "ligand_smiles": "C(C(C(C(C(C(=O)O)O)O)O)O)OP(=O)(O)O",
+      "apo_length": 558
+    },
+    {
+      "accession": "Q9NUW8",
+      "apo": "1JY1",
+      "holo": "6DHU",
+      "ligand": "GHM",
+      "ligand_heavy": 15,
+      "ligand_smiles": "c1cc(c(cc1C(=O)O)C(=O)O)C(=O)O",
+      "apo_length": 464
+    },
+    {
+      "accession": "Q9P4R4",
+      "apo": "1E5L",
+      "holo": "1E5Q",
+      "ligand": "SHR",
+      "ligand_heavy": 19,
+      "ligand_smiles": "C(CCNC(CCC(=O)O)C(=O)O)CC(C(=O)O)N",
+      "apo_length": 450
+    },
+    {
+      "accession": "Q9R5V5",
+      "apo": "1F8X",
+      "holo": "1F8Y",
+      "ligand": "5MD",
+      "ligand_heavy": 17,
+      "ligand_smiles": "CN1C=C(C(=O)NC1=O)C2CC(C(O2)CO)O",
+      "apo_length": 157
+    },
+    {
+      "accession": "Q9TVW2",
+      "apo": "1LIO",
+      "holo": "1DGM",
+      "ligand": "ADN",
+      "ligand_heavy": 19,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)CO)O)O)N",
+      "apo_length": 363
+    },
+    {
+      "accession": "Q9U2M7",
+      "apo": "1KT9",
+      "holo": "1KTG",
+      "ligand": "AMP",
+      "ligand_heavy": 23,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)O)O)O)N",
+      "apo_length": 138
+    },
+    {
+      "accession": "Q9U5N6",
+      "apo": "1EPX",
+      "holo": "2QDG",
+      "ligand": "2FP",
+      "ligand_heavy": 20,
+      "ligand_smiles": "C(C(C(C(C(=O)COP(=O)(O)O)O)O)O)OP(=O)(O)O",
+      "apo_length": 370
+    },
+    {
+      "accession": "Q9U6Y8",
+      "apo": "1G7K",
+      "holo": "8BGL",
+      "ligand": "1PE",
+      "ligand_heavy": 16,
+      "ligand_smiles": "C(COCCOCCOCCOCCO)O",
+      "apo_length": 234
+    },
+    {
+      "accession": "Q9UUB1",
+      "apo": "1KZ1",
+      "holo": "1KYV",
+      "ligand": "RBF",
+      "ligand_heavy": 27,
+      "ligand_smiles": "Cc1cc2c(cc1C)N(C3=NC(=O)NC(=O)C3=N2)CC(C(C(CO)O)O)O",
+      "apo_length": 159
+    },
+    {
+      "accession": "Q9WYE2",
+      "apo": "1HL8",
+      "holo": "2ZX6",
+      "ligand": "ZX6",
+      "ligand_heavy": 24,
+      "ligand_smiles": "CC1C(C(C(C(N1)CNC(=O)Cc2c[nH]c3c2cccc3)O)O)O",
+      "apo_length": 449
+    },
+    {
+      "accession": "Q9WZC2",
+      "apo": "1INL",
+      "holo": "1JQ3",
+      "ligand": "AAT",
+      "ligand_heavy": 29,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)CSC(=CCN)CCCCCN)O)O)N",
+      "apo_length": 296
+    },
+    {
+      "accession": "Q9WZU0",
+      "apo": "1E4F",
+      "holo": "4A2B",
+      "ligand": "AGS",
+      "ligand_heavy": 31,
+      "ligand_smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=S)(O)O)O)O)N",
+      "apo_length": 419
+    },
+    {
+      "accession": "Q9ZEU2",
+      "apo": "1JGI",
+      "holo": "3UEQ",
+      "ligand": "OTU",
+      "ligand_heavy": 23,
+      "ligand_smiles": "C(C1C(C(C(C(O1)OC(C(C(CO)O)O)C(=O)CO)O)O)O)O",
+      "apo_length": 628
+    },
+    {
+      "accession": "Q9ZF99",
+      "apo": "1B8P",
+      "holo": "1B8U",
+      "ligand": "NAD",
+      "ligand_heavy": 44,
+      "ligand_smiles": "c1cc(c[n+](c1)C2C(C(C(O2)COP(=O)([O-])OP(=O)(O)OCC3C(C(C(O3)n4cnc5c4ncnc5N)O)O)O)O)C(=O)N",
+      "apo_length": 329
+    },
+    {
+      "accession": "Q9ZGI2",
+      "apo": "1MNQ",
+      "holo": "2HFJ",
+      "ligand": "YML",
+      "ligand_heavy": 17,
+      "ligand_smiles": "CC(CC(C)C(C(C)C(=O)CP(=O)O)O)CO",
+      "apo_length": 298
+    }
+  ]
+}

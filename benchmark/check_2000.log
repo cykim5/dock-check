@@ -1,0 +1,332 @@
+keep  O00299   apo 1K0O holo 1K0N GSH  apo site: side-chain, 1/20 atoms clash
+drop  O05205   1KMZ/1KLL  superposition RMSD 12.59 A
+drop  O14786   1KEX/5IYY  only 0 residue numbers in common
+drop  O15527   1LWY/10MN  ligand A1C6R not found in 10MN
+keep  O26232   apo 1DV7 holo 1DVJ UP6  apo site: clear, 0/21 atoms clash
+keep  O26359   apo 1G7R holo 1G7S GDP  apo site: side-chain, 4/28 atoms clash
+keep  O27099   apo 1KUU holo 2NTK IMP  apo site: side-chain, 2/23 atoms clash
+keep  O27818   apo 1EP0 holo 1EPZ TYD  apo site: clear, 0/25 atoms clash
+keep  O30298   apo 1LBW holo 1LBX IPD  apo site: clear, 0/16 atoms clash
+keep  O33199   apo 1MP2 holo 1MK1 APR  apo site: clear, 0/36 atoms clash
+keep  O43001   apo 1I9Y holo 1I9Z 2IP  apo site: side-chain, 4/20 atoms clash
+keep  O55012   apo 1HF8 holo 1HG2 IP2  apo site: side-chain, 1/20 atoms clash
+drop  O58328   1L2L/5O0J  superposition RMSD 4.45 A
+keep  O59952   apo 1DU4 holo 1GT6 OLA  apo site: side-chain, 20/20 atoms clash
+keep  O66529   apo 1HQK holo 1NQU RDL  apo site: clear, 0/23 atoms clash
+keep  O67135   apo 1C3P holo 1C3R TSN  apo site: side-chain, 7/22 atoms clash
+drop  O68720   1HUF/2Y2F  only 0 residue numbers in common
+keep  O74237   apo 1JEZ holo 1MI3 NAD  apo site: backbone, 14/44 atoms clash
+drop  O77093   1FG4/1I5G  sequence identity 0.18 over 144 matched residues
+keep  O85465   apo 1A3H holo 1H2J DCB  apo site: side-chain, 2/35 atoms clash
+keep  O88339   apo 1EYH holo 1H0A I3P  apo site: side-chain, 1/24 atoms clash
+keep  O92956   apo 1ASV holo 1A5V Y3  apo site: clear, 0/23 atoms clash
+keep  P00282   apo 1E65 holo 1BEX RBU  apo site: backbone, 2/30 atoms clash
+drop  P00509   1BQD/1AAW  sequence identity 0.47 over 386 matched residues
+keep  P00524   apo 1BKL holo 1BKM 1C5  apo site: side-chain, 7/41 atoms clash
+keep  P00573   apo 1CEZ holo 2PI4 GH3  apo site: side-chain, 2/31 atoms clash
+keep  P00590   apo 1AGY holo 1OXM TC4  apo site: side-chain, 3/26 atoms clash
+drop  P00639   1DNK/2DNJ  apo site occupied by NAG
+keep  P00644   apo 1EQV holo 1A2T THP  apo site: clear, 0/25 atoms clash
+keep  P00649   apo 1GOU holo 1GOY 3GP  apo site: side-chain, 5/24 atoms clash
+keep  P00651   apo 1B2M holo 1BIR 2GP  apo site: side-chain, 3/24 atoms clash
+keep  P00711   apo 1F6R holo 7EKA EGT  apo site: backbone, 6/22 atoms clash
+keep  P00717   apo 1GBS holo 1LSP BUL  apo site: side-chain, 1/35 atoms clash
+keep  P00730   apo 1ARL holo 1CBX BZS  apo site: clear, 0/15 atoms clash
+keep  P00746   apo 1DSU holo 5FBE 5W5  apo site: backbone, 14/33 atoms clash
+drop  P00747   1DDJ/4CIK  only 0 residue numbers in common
+drop  P00751   1DLE/2OK5  sequence identity 0.08 over 199 matched residues
+keep  P00766   apo 1CHG holo 4Q2K 5BF  apo site: backbone, 12/45 atoms clash
+keep  P00787   apo 1CPJ holo 1THE 0E6  apo site: side-chain, 3/35 atoms clash
+keep  P00803   apo 1KN9 holo 1B12 1PN  apo site: side-chain, 8/20 atoms clash
+keep  P00807   apo 1BLP holo 1BLH FOS  apo site: side-chain, 2/15 atoms clash
+drop  P00883   1EX5/1ZAI  superposition RMSD 3.58 A
+keep  P00918   apo 1CVF holo 1A42 BZU  apo site: side-chain, 2/23 atoms clash
+drop  P01009   1IZ2/7AEL  RuntimeError: chain name too long for the PDB format: AAA
+drop  P01012   1JTI/1UHG  superposition RMSD 9.05 A
+keep  P01070   apo 1AVU holo 6NTT 21D  apo site: side-chain, 5/18 atoms clash
+drop  P01139   1BET/4EAX  superposition RMSD 2.01 A
+keep  P01375   apo 1A8M holo 2AZ5 307  apo site: backbone, 13/40 atoms clash
+keep  P01556   apo 1CHQ holo 1JR0 A24  apo site: side-chain, 3/32 atoms clash
+keep  P01584   apo 1HIB holo 5R87 K0G  apo site: backbone, 3/16 atoms clash
+keep  P01709   apo 1DCL holo 5ACL SAS  apo site: side-chain, 13/28 atoms clash
+drop  P01857   1H3X/4ACP  superposition RMSD 2.29 A
+keep  P02649   apo 1BZ4 holo 6NCO KQP  apo site: clear, 0/24 atoms clash
+keep  P02693   apo 1DC9 holo 1ICM MYR  apo site: clear, 0/16 atoms clash
+drop  P02753   1BRQ/13AH  ligand A1DE1 not found in 13AH
+keep  P02754   apo 1BSY holo 1B0O PLM  apo site: side-chain, 2/18 atoms clash
+keep  P02766   apo 1BZE holo 1BM7 FLF  apo site: clear, 0/20 atoms clash
+keep  P02767   apo 1GKE holo 1IE4 T44  apo site: backbone, 2/24 atoms clash
+drop  P02768   1AO6/1BJ5  superposition RMSD 4.63 A
+keep  P02829   apo 1AH6 holo 1A4H GDM  apo site: side-chain, 1/40 atoms clash
+keep  P02879   apo 1IFT holo 1BR5 NEO  apo site: side-chain, 12/18 atoms clash
+keep  P03211   apo 1B3T holo 6NPI KW1  apo site: clear, 0/16 atoms clash
+drop  P03300   1L1N/1RA7  sequence identity 0.07 over 179 matched residues
+drop  P03355   1D1U/1ZTT  only 0 residue numbers in common
+drop  P03366   1HAR/1A9M  sequence identity 0.12 over 83 matched residues
+keep  P03962   apo 1DQW holo 1DQX BMP  apo site: clear, 0/22 atoms clash
+keep  P04117   apo 1ALB holo 1ADL ACD  apo site: side-chain, 5/22 atoms clash
+drop  P04275   1ATZ/3GXB  only 0 residue numbers in common
+keep  P04547   apo 1BGT holo 1BGU UDP  apo site: clear, 0/25 atoms clash
+drop  P04578   1DLB/4JPJ  sequence identity 0.02 over 53 matched residues
+keep  P04584   apo 1HSI holo 1HII C20  apo site: side-chain, 5/41 atoms clash
+keep  P04585   apo 1G6L holo 1DMP DMQ  apo site: clear, 0/40 atoms clash
+keep  P04905   apo 1GSC holo 1MTC GPR  apo site: clear, 0/35 atoms clash
+drop  P05067   1AAP/3OVJ  only 6 residue numbers in common
+drop  P05121   1DVN/3UT3  superposition RMSD 5.43 A
+drop  P05364   1GCE/1BLS  sequence identity 0.61 over 356 matched residues
+keep  P05798   apo 1BOX holo 1GMP 2GP  apo site: backbone, 3/24 atoms clash
+drop  P05896   1AZ5/1SIV  sequence identity 0.95 over 95 matched residues
+keep  P06229   apo 1EXN holo 5HML B3P  apo site: backbone, 9/19 atoms clash
+drop  P06612   1CY9/1CY0  superposition RMSD 3.18 A
+keep  P06709   apo 1BIA holo 1HXD BTN  apo site: side-chain, 2/16 atoms clash
+drop  P06744   1JLH/9FKC  sequence identity 0.05 over 555 matched residues
+drop  P06786   1BJT/1PVG  only 0 residue numbers in common
+keep  P06911   apo 1EPA holo 1EPB 9CR  apo site: side-chain, 7/22 atoms clash
+keep  P06968   apo 1DUP holo 1DUD DUD  apo site: clear, 0/24 atoms clash
+keep  P07102   apo 1DKL holo 1DKP IHP  apo site: side-chain, 7/36 atoms clash
+keep  P07254   apo 1CTN holo 1FFQ AMI  apo site: side-chain, 5/15 atoms clash
+drop  P07445   1DMN/1CQS  only 0 residue numbers in common
+drop  P07674   1IGU/8QA8  only 0 residue numbers in common
+keep  P07711   apo 1CS8 holo 2XU1 424  apo site: backbone, 35/35 atoms clash
+drop  P07986   1FH9/1J01  apo site occupied by LOX,XYP
+keep  P08244   apo 1L2U holo 1EIX BMQ  apo site: clear, 0/22 atoms clash
+keep  P08263   apo 1GSD holo 1K3L GTX  apo site: side-chain, 1/26 atoms clash
+drop  P08515   1GTA/10ZF  ligand A1DCD not found in 10ZF
+keep  P08519   apo 1KIV holo 4BV5 5C3  apo site: side-chain, 1/20 atoms clash
+keep  P08659   apo 1LCI holo 3IES M24  apo site: backbone, 19/43 atoms clash
+drop  P08661   1BV4/1KZD  sequence identity 0.07 over 106 matched residues
+drop  P08921   1A6P/1CCZ  sequence identity 0.09 over 94 matched residues
+keep  P09038   apo 1BFG holo 5X1O I3P  apo site: clear, 0/24 atoms clash
+keep  P09211   apo 1EOH holo 10GS VWW  apo site: side-chain, 1/33 atoms clash
+drop  P09464   1KXO/1BBP  sequence identity 0.03 over 160 matched residues
+drop  P09651   1HA1/9F4D  sequence identity 0.07 over 162 matched residues
+keep  P0A0Z8   apo 1EZI holo 1EYR CDP  apo site: side-chain, 2/25 atoms clash
+keep  P0A2W6   apo 1FTF holo 1FTH A3P  apo site: clear, 0/27 atoms clash
+keep  P0A6F5   apo 1DK7 holo 1KP8 AGS  apo site: clear, 0/31 atoms clash
+keep  P0A6Q3   apo 1MKB holo 1MKA DAC  apo site: side-chain, 3/18 atoms clash
+keep  P0A6R0   apo 1HNK holo 1MZS 669  apo site: side-chain, 1/30 atoms clash
+keep  P0A6X3   apo 1HK9 holo 3QO3 ATP  apo site: clear, 0/31 atoms clash
+keep  P0A738   apo 1EKR holo 4PYA 2X3  apo site: backbone, 11/32 atoms clash
+keep  P0A759   apo 1CD5 holo 1FQO F6R  apo site: side-chain, 3/16 atoms clash
+keep  P0A794   apo 1HO1 holo 1HO4 PXP  apo site: side-chain, 2/16 atoms clash
+keep  P0A7D4   apo 1ADI holo 1HON GNH  apo site: clear, 0/28 atoms clash
+drop  P0A7Y4   1F21/3HYF  only 18 residue numbers in common
+keep  P0A870   apo 1I2N holo 4RZ6 P6G  apo site: clear, 0/19 atoms clash
+keep  P0A884   apo 1AJM holo 1AOB DDU  apo site: clear, 0/15 atoms clash
+keep  P0A8U6   apo 1MJM holo 1CMC SAM  apo site: clear, 0/27 atoms clash
+keep  P0A953   apo 1DD8 holo 1FJ8 CER  apo site: side-chain, 10/16 atoms clash
+drop  P0A988   1MMI/3BEP  only 0 residue numbers in common
+keep  P0A9B2   apo 1DC5 holo 1DC6 NAD  apo site: backbone, 2/44 atoms clash
+keep  P0A9J4   apo 1KS9 holo 1YON A2R  apo site: backbone, 9/40 atoms clash
+keep  P0A9M5   apo 1A98 holo 1A95 PCP  apo site: clear, 0/22 atoms clash
+keep  P0AAI5   apo 1KAS holo 3G11 P9C  apo site: backbone, 2/38 atoms clash
+keep  P0ABH9   apo 1K6K holo 1R6B ADP  apo site: clear, 0/27 atoms clash
+keep  P0ABP8   apo 1ECP holo 1A69 FMB  apo site: clear, 0/19 atoms clash
+keep  P0ACT4   apo 1A6I holo 1ORK ATC  apo site: side-chain, 2/37 atoms clash
+keep  P0AEB2   apo 1HD8 holo 1Z6F BO9  apo site: side-chain, 5/41 atoms clash
+drop  P0AEG4   1ACV/1U3A  superposition RMSD 2.10 A
+drop  P0AEQ3   1GGG/9P4E  ligand A1C21 not found in 9P4E
+drop  P0AEX9   1ANF/3CSB  superposition RMSD 4.16 A
+drop  P0AFL3   1J2A/7ZFM  sequence identity 0.90 over 164 matched residues
+keep  P0C890   apo 1GV1 holo 1GUZ NAD  apo site: backbone, 10/44 atoms clash
+keep  P0CK31   apo 1MUK holo 1N35 CH1  apo site: clear, 0/28 atoms clash
+keep  P0DJQ7   apo 1M1Z holo 1MBZ IOT  apo site: backbone, 6/38 atoms clash
+keep  P0DTD1   apo 12VU holo 10DV 7YY  apo site: backbone, 13/37 atoms clash
+drop  P10104   1AVY/4NCW  only 0 residue numbers in common
+keep  P10121   apo 1FTS holo 5NIY GNP  apo site: backbone, 10/32 atoms clash
+keep  P10186   apo 1LAU holo 2C53 DUR  apo site: clear, 0/16 atoms clash
+keep  P10282   apo 1FUS holo 1FUT 2GP  apo site: backbone, 4/24 atoms clash
+drop  P10584   1IZ9/1BDM  sequence identity 0.08 over 311 matched residues
+drop  P10586   1LAR/2YD8  only 0 residue numbers in common
+drop  P10599   1AUC/3E3E  superposition RMSD 2.39 A
+keep  P10807   apo 1A4U holo 1B14 NAD  apo site: backbone, 4/44 atoms clash
+keep  P11204   apo 1DUN holo 1DUC DUD  apo site: backbone, 2/24 atoms clash
+drop  P11215   1MF7/4XW2  superposition RMSD 3.10 A
+keep  P11362   apo 1FGK holo 1AGW SU2  apo site: backbone, 2/25 atoms clash
+drop  P11717   1E6F/6N5X  only 0 residue numbers in common
+drop  P11904   1MWK/1MWM  superposition RMSD 3.98 A
+keep  P11926   apo 1D7K holo 2OO0 PLP  apo site: side-chain, 16/16 atoms clash
+drop  P11941   1LMQ/1BB7  apo site occupied by NAG,NDG
+keep  P12318   apo 1FCG holo 3RY4 NAG  apo site: side-chain, 2/14 atoms clash
+drop  P12497   1A8O/1HYV  sequence identity 0.05 over 57 matched residues
+keep  P12528   apo 1CLW holo 2XC1 PE4  apo site: clear, 0/13 atoms clash
+drop  P12758   1K3F/1RXC  superposition RMSD 2.16 A
+drop  P12931   1FMK/1O41  only 25 residue numbers in common
+keep  P13000   apo 1BYI holo 1A82 ATP  apo site: backbone, 3/31 atoms clash
+keep  P13051   apo 1AKZ holo 2HXM 302  apo site: backbone, 2/25 atoms clash
+keep  P13254   apo 1GC2 holo 5X2X 4LM  apo site: clear, 0/22 atoms clash
+keep  P13255   apo 1BHJ holo 1XVA SAM  apo site: side-chain, 4/27 atoms clash
+keep  P13376   apo 1B0Z holo 1C7R PA5  apo site: clear, 0/15 atoms clash
+keep  P14061   apo 1BHS holo 1A27 EST  apo site: side-chain, 1/20 atoms clash
+keep  P14174   apo 1CGQ holo 1GCZ YZ9  apo site: clear, 0/17 atoms clash
+keep  P14489   apo 1EWZ holo 1K6R MX1  apo site: backbone, 13/29 atoms clash
+drop  P14555   1BBC/1DB4  sequence identity 0.22 over 116 matched residues
+drop  P15454   1EX6/1EX7  superposition RMSD 3.64 A
+keep  P15494   apo 1BV1 holo 4A80 2AN  apo site: side-chain, 4/21 atoms clash
+keep  P15531   apo 1JXV holo 1UCN ADP  apo site: side-chain, 2/27 atoms clash
+keep  P15569   apo 1LJP holo 2AIB ERG  apo site: side-chain, 17/29 atoms clash
+keep  P15570   apo 1BEO holo 1BXM ERG  apo site: side-chain, 27/29 atoms clash
+keep  P15636   apo 1ARB holo 1ARC TCK  apo site: side-chain, 4/20 atoms clash
+keep  P15879   apo 1G24 holo 1UZI V4O  apo site: backbone, 1/16 atoms clash
+drop  P16088   1F7O/1F7K  only 0 residue numbers in common
+keep  P16094   apo 1AHC holo 1AHB FMP  apo site: side-chain, 1/23 atoms clash
+keep  P16622   apo 1LBQ holo 7L78 CHD  apo site: side-chain, 2/29 atoms clash
+keep  P17599   apo 1AUV holo 1AUX AGS  apo site: backbone, 5/31 atoms clash
+drop  P17931   1A3K/1KJR  apo site occupied by GAL
+keep  P18031   apo 1A5Y holo 1AAX BPM  apo site: clear, 0/23 atoms clash
+keep  P18902   apo 1HBQ holo 1ERB ETR  apo site: side-chain, 9/24 atoms clash
+keep  P19080   apo 1FNK holo 1COM PRE  apo site: side-chain, 3/16 atoms clash
+keep  P19157   apo 1BAY holo 1GLP GTS  apo site: side-chain, 4/23 atoms clash
+drop  P19491   1FTO/1FTK  sequence identity 0.03 over 234 matched residues
+drop  P19793   1G1U/1FBY  only 0 residue numbers in common
+drop  P19821   1KTQ/1QSS  superposition RMSD 3.43 A
+drop  P19909   12LO/10DV  sequence identity 0.02 over 56 matched residues
+drop  P20701   1MQA/1RD4  superposition RMSD 2.94 A
+keep  P20974   apo 1GY0 holo 1OG1 TAD  apo site: clear, 0/43 atoms clash
+keep  P21674   apo 1LR9 holo 1LR8 IHS  apo site: clear, 0/28 atoms clash
+keep  P21856   apo 1GND holo 1LV0 GER  apo site: backbone, 5/20 atoms clash
+keep  P22073   apo 1BGA holo 1E4I NFG  apo site: side-chain, 5/24 atoms clash
+keep  P22535   apo 1CJD holo 7OOK Z80  apo site: side-chain, 1/21 atoms clash
+drop  P22629   1KFF/1DF8  superposition RMSD 2.04 A
+keep  P22887   apo 1HLW holo 1B4S ADP  apo site: side-chain, 1/27 atoms clash
+keep  P23202   apo 1G6W holo 1K0B GSH  apo site: clear, 0/20 atoms clash
+drop  P23472   1HVQ/1LLO  apo site occupied by NAG
+keep  P23540   apo 1BK7 holo 1J1F 5GP  apo site: side-chain, 4/24 atoms clash
+drop  P24058   1AUW/1DCN  sequence identity 0.07 over 422 matched residues
+keep  P24476   apo 1LP8 holo 1LPC CMP  apo site: clear, 0/22 atoms clash
+drop  P24941   1HCL/13GK  ligand A1DFY not found in 13GK
+drop  P25054   1M5I/8GSJ  only 0 residue numbers in common
+keep  P25774   apo 1GLO holo 1MS6 BLN  apo site: side-chain, 1/29 atoms clash
+drop  P26281   1HKA/1EQM  superposition RMSD 3.10 A
+keep  P26663   apo 1C2P holo 1GX5 GTP  apo site: clear, 0/32 atoms clash
+keep  P27000   apo 1GLN holo 1J09 ATP  apo site: side-chain, 4/31 atoms clash
+keep  P27115   apo 1FO9 holo 1FOA UD1  apo site: side-chain, 4/39 atoms clash
+drop  P27694   1FGU/4IJH  only 0 residue numbers in common
+keep  P28012   apo 1EYP holo 1EYQ NAR  apo site: side-chain, 3/20 atoms clash
+keep  P28523   apo 1JAM holo 1DAW ANP  apo site: side-chain, 11/31 atoms clash
+keep  P28650   apo 1J4B holo 1IWE IMP  apo site: backbone, 7/23 atoms clash
+keep  P29208   apo 1FHU holo 1FHV OSB  apo site: side-chain, 7/16 atoms clash
+keep  P29218   apo 1IMF holo 1AWB IPD  apo site: clear, 0/16 atoms clash
+keep  P29241   apo 1LBE holo 3I9K NAD  apo site: clear, 0/44 atoms clash
+keep  P29717   apo 1CZ1 holo 2PB1 NFG  apo site: clear, 0/24 atoms clash
+keep  P29965   apo 1ALY holo 3LKJ NAG  apo site: side-chain, 2/14 atoms clash
+keep  P30046   apo 1DPT holo 6C5F 7L9  apo site: side-chain, 8/21 atoms clash
+keep  P30074   apo 1BI5 holo 1CGK NAR  apo site: side-chain, 5/20 atoms clash
+keep  P30907   apo 10PQ holo 9PXQ NAD  apo site: side-chain, 7/44 atoms clash
+keep  P30967   apo 1LTU holo 1LTZ HBI  apo site: clear, 0/17 atoms clash
+drop  P31016   1BFE/1JXM  only 0 residue numbers in common
+drop  P31751   1GZK/3D0E  superposition RMSD 2.48 A
+keep  P32396   apo 1AK1 holo 1C1H MMP  apo site: backbone, 17/43 atoms clash
+keep  P32455   apo 1DG3 holo 1F5N GNP  apo site: backbone, 12/32 atoms clash
+keep  P32557   apo 1BED holo 7LUI TCH  apo site: side-chain, 4/35 atoms clash
+drop  P32890   1LT5/1EEF  apo site occupied by GAL
+keep  P36217   apo 1ENX holo 1RED C5X  apo site: side-chain, 2/16 atoms clash
+keep  P36924   apo 1CQY holo 1J11 EPG  apo site: clear, 0/16 atoms clash
+drop  P39476   1BNZ/5B0I  sequence identity 0.06 over 64 matched residues
+keep  P39593   apo 1EKQ holo 1ESQ ATP  apo site: side-chain, 1/31 atoms clash
+drop  P39594   1G4E/1G4P  only 0 residue numbers in common
+drop  P41240   1CSK/1BYG  only 0 residue numbers in common
+keep  P42216   apo 1H7E holo 1H7F C5P  apo site: side-chain, 6/21 atoms clash
+keep  P43577   apo 1I21 holo 1I1D 16G  apo site: clear, 0/19 atoms clash
+keep  P44539   apo 1F6P holo 1F73 HMN  apo site: side-chain, 2/21 atoms clash
+drop  P45568   1K5H/1T1R  sequence identity 0.07 over 397 matched residues
+keep  P46107   apo 1AUG holo 3RO0 TPT  apo site: side-chain, 9/19 atoms clash
+keep  P46844   apo 1GCU holo 1LC3 NAD  apo site: clear, 0/44 atoms clash
+keep  P46925   apo 1LF4 holo 1LEE R36  apo site: backbone, 6/39 atoms clash
+drop  P47929   1BKZ/28RL  ligand A1JZ9 not found in 28RL
+keep  P48736   apo 1E8Y holo 1E8Z STU  apo site: side-chain, 5/35 atoms clash
+keep  P49235   apo 1E1E holo 1E4N HBO  apo site: side-chain, 1/15 atoms clash
+drop  P49333   1DCF/4PL9  only 0 residue numbers in common
+keep  P49435   apo 1G2Q holo 5VJN IR8  apo site: side-chain, 2/19 atoms clash
+keep  P49773   apo 1KPC holo 1AV5 AP2  apo site: side-chain, 7/27 atoms clash
+keep  P50389   apo 1JDU holo 1JDT MTA  apo site: clear, 0/20 atoms clash
+keep  P50870   apo 1KK6 holo 3DHO B2M  apo site: clear, 0/26 atoms clash
+keep  P52061   apo 1K7K holo 2PYU IMP  apo site: side-chain, 1/23 atoms clash
+keep  P52293   apo 1IAL holo 4U54 3C5  apo site: clear, 0/15 atoms clash
+keep  P52663   apo 1BUE holo 1BUL AP3  apo site: side-chain, 1/17 atoms clash
+drop  P52682   1DY6/9IL7  ligand A1L2O not found in 9IL7
+keep  P52778   apo 1ICX holo 4RYV ZEA  apo site: backbone, 10/16 atoms clash
+keep  P53355   apo 1JKS holo 1IG1 ANP  apo site: clear, 0/31 atoms clash
+keep  P54278   apo 1H7S holo 7RCI ATP  apo site: side-chain, 2/31 atoms clash
+keep  P56221   apo 1IDP holo 2STD CRP  apo site: side-chain, 1/20 atoms clash
+keep  P56649   apo 1CRW holo 1DSS NAD  apo site: backbone, 8/44 atoms clash
+keep  P56740   apo 1DHN holo 1RRI A45  apo site: backbone, 1/20 atoms clash
+keep  P59071   apo 1CL5 holo 1FV0 9AR  apo site: side-chain, 1/26 atoms clash
+drop  P59666   1DFN/1ZMH  only 27 residue numbers in common
+keep  P60327   apo 1ERZ holo 1UF8 ING  apo site: side-chain, 6/15 atoms clash
+keep  P60568   apo 1M4C holo 1M48 FRG  apo site: side-chain, 8/33 atoms clash
+keep  P61459   apo 1DCO holo 1DCP HBI  apo site: backbone, 1/17 atoms clash
+keep  P61823   apo 1AFU holo 1AFK PAP  apo site: side-chain, 1/31 atoms clash
+keep  P62593   apo 1CK3 holo 1AXB FOS  apo site: side-chain, 1/15 atoms clash
+keep  P77173   apo 1F46 holo 1S1J IQZ  apo site: clear, 0/18 atoms clash
+drop  P80702   1FJH/1FK8  only 0 residue numbers in common
+keep  P81245   apo 1A3Y holo 1DZM BZM  apo site: clear, 0/16 atoms clash
+keep  P82980   apo 1GGL holo 6E5W HVD  apo site: clear, 0/23 atoms clash
+keep  P94368   apo 1KYH holo 3RPH AMP  apo site: clear, 0/23 atoms clash
+keep  P9WQN9   apo 1DQZ holo 1VA5 SOG  apo site: side-chain, 1/20 atoms clash
+keep  Q02078   apo 1EGW holo 3MU6 BXL  apo site: side-chain, 2/25 atoms clash
+keep  Q02763   apo 1FVR holo 2OO8 RAJ  apo site: backbone, 38/39 atoms clash
+keep  Q02834   apo 1EUR holo 1EUS DAN  apo site: side-chain, 4/20 atoms clash
+drop  Q03137   1B0X/2XYU  only 0 residue numbers in common
+drop  Q03555   1IHC/5ERR  only 0 residue numbers in common
+keep  Q04049   apo 1JIH holo 2WTF DTP  apo site: side-chain, 3/30 atoms clash
+drop  Q04207   1BFT/9BDW  only 0 residue numbers in common
+drop  Q05128   1H2C/7JZJ  superposition RMSD 3.27 A
+drop  Q05193   1DYN/2X2E  sequence identity 0.11 over 113 matched residues
+drop  Q06187   1K2P/1B55  only 0 residue numbers in common
+drop  Q07817   1MAZ/3SPF  superposition RMSD 2.01 A
+drop  Q07889   1DBH/5OVE  only 0 residue numbers in common
+keep  Q09734   apo 1JVW holo 8BK4 WRL  apo site: backbone, 3/32 atoms clash
+keep  Q13231   apo 1LQ0 holo 1HKK AMI  apo site: side-chain, 1/15 atoms clash
+drop  Q13477   1GSM/1BQS  superposition RMSD 2.65 A
+drop  Q15149   1MB8/5J1G  only 0 residue numbers in common
+drop  Q15661   1LTO/2ZEB  sequence identity 0.06 over 222 matched residues
+drop  Q16637   1MHN/7W2P  superposition RMSD 2.01 A
+keep  Q16836   apo 1F14 holo 1F0Y NAD  apo site: backbone, 11/44 atoms clash
+drop  Q26966   1MS9/1MS0  apo site occupied by GAL
+keep  Q27743   apo 1CEQ holo 1CET CLQ  apo site: side-chain, 2/22 atoms clash
+keep  Q2RSB2   apo 1L7D holo 1F8G NAD  apo site: side-chain, 1/44 atoms clash
+keep  Q46041   apo 1FR1 holo 1FR6 AZR  apo site: side-chain, 4/28 atoms clash
+keep  Q46389   apo 1F6Y holo 2E7F C2F  apo site: side-chain, 2/33 atoms clash
+keep  Q46822   apo 1HZT holo 1NFZ EIP  apo site: side-chain, 1/15 atoms clash
+keep  Q54276   apo 1E15 holo 1E6R AMI  apo site: side-chain, 3/15 atoms clash
+drop  Q54436   1FE6/1YBK  only 49 residue numbers in common
+drop  Q54873   1LXK/1W3Y  apo site occupied by BDP,NAG
+drop  Q55418   1MI8/6FRG  sequence identity 0.94 over 140 matched residues
+keep  Q57679   apo 1B78 holo 2MJP ANP  apo site: side-chain, 2/31 atoms clash
+keep  Q58504   apo 1FWL holo 1FWK ADP  apo site: clear, 0/27 atoms clash
+keep  Q5SIY4   apo 1DR0 holo 1HEX NAD  apo site: backbone, 5/44 atoms clash
+drop  Q61091   1IJY/6TFB  sequence identity 0.04 over 94 matched residues
+drop  Q61830   1FWV/1DQO  apo site occupied by FUC,MAG,SGA
+keep  Q63537   apo 1I7N holo 1I7L ATP  apo site: backbone, 28/31 atoms clash
+keep  Q8DPI6   apo 1JYK holo 1JYL CDC  apo site: side-chain, 1/31 atoms clash
+keep  Q8DR49   apo 1K47 holo 3GON ANP  apo site: backbone, 15/31 atoms clash
+drop  Q8RQP5   1IV1/1IV2  only 0 residue numbers in common
+keep  Q8UVG6   apo 1KQX holo 1KQW RTL  apo site: side-chain, 12/21 atoms clash
+keep  Q8VP84   apo 1KHD holo 1KGZ PRP  apo site: side-chain, 3/22 atoms clash
+keep  Q8WTS6   apo 1MUF holo 1N6A SAM  apo site: backbone, 2/27 atoms clash
+drop  Q8WZ42   1G1C/2Y9R  sequence identity 0.09 over 97 matched residues
+drop  Q92876   1GVL/3VFE  sequence identity 0.94 over 214 matched residues
+keep  Q93K97   apo 1G0S holo 1G9Q APR  apo site: side-chain, 2/36 atoms clash
+drop  Q96EP1   1LGQ/2XOC  only 0 residue numbers in common
+keep  Q96R05   apo 1LPJ holo 6E6K HVD  apo site: side-chain, 7/23 atoms clash
+keep  Q97R46   apo 1G95 holo 1G97 UD1  apo site: backbone, 1/39 atoms clash
+keep  Q99497   apo 1J42 holo 3CZ9 P4C  apo site: backbone, 3/22 atoms clash
+keep  Q9HAN9   apo 1KKU holo 1KQN NAD  apo site: side-chain, 4/44 atoms clash
+keep  Q9N1E2   apo 1HM5 holo 1DQR 6PG  apo site: side-chain, 3/17 atoms clash
+keep  Q9NUW8   apo 1JY1 holo 6DHU GHM  apo site: side-chain, 5/15 atoms clash
+drop  Q9P4R4   1E5L/1E5Q  superposition RMSD 2.44 A
+drop  Q9R5V5   1F8X/1F8Y  only 0 residue numbers in common
+drop  Q9TVW2   1LIO/1DGM  superposition RMSD 3.01 A
+keep  Q9U2M7   apo 1KT9 holo 1KTG AMP  apo site: side-chain, 12/23 atoms clash
+keep  Q9U5N6   apo 1EPX holo 2QDG 2FP  apo site: side-chain, 1/19 atoms clash
+drop  Q9U6Y8   1G7K/8BGL  sequence identity 0.82 over 214 matched residues
+keep  Q9UUB1   apo 1KZ1 holo 1KYV RBF  apo site: side-chain, 4/27 atoms clash
+keep  Q9WYE2   apo 1HL8 holo 2ZX6 ZX6  apo site: side-chain, 1/24 atoms clash
+keep  Q9WZC2   apo 1INL holo 1JQ3 AAT  apo site: side-chain, 2/29 atoms clash
+keep  Q9WZU0   apo 1E4F holo 4A2B AGS  apo site: side-chain, 1/31 atoms clash
+drop  Q9ZEU2   1JGI/3UEQ  apo site occupied by FRU,GLC
+keep  Q9ZF99   apo 1B8P holo 1B8U NAD  apo site: side-chain, 2/44 atoms clash
+keep  Q9ZGI2   apo 1MNQ holo 2HFJ YML  apo site: side-chain, 2/17 atoms clash
+
+221 of 330 pairs kept, written to pairs_2000.json

@@ -158,3 +158,21 @@ This amendment makes the test harder to pass. If the two arms turn out indisting
 
 The dead holo controls from the pilot are a separate and still open problem. Every native in the pilot scored within 0.4 kcal/mol of the median decoy in the structure it was crystallised in, so those pairs have little rank to lose whichever arm they are in. A sound null does not help a pair that cannot show the effect. Any rule for excluding dead controls still has to come from something other than the docking result, for the regression reason recorded in the pilot section.
 
+## What the wider draw found, 2026-12-04
+
+The slice of 2000 apo entities gave 330 candidates and 221 pairs that pass the seven rules: 117 `side-chain`, 47 `backbone`, 57 `clear`. That is far more than the quotas of 25 and 12 need. Three things turned up while checking it, and all three are measured from structures alone, with no docking result involved.
+
+**Two bugs in the selection code, both fixed.**
+
+The downloader asked only for legacy PDB files. The PDB stopped generating those for newer depositions, so every recent entry was being skipped as a 404. That is not a neutral gap. The entries lost were the modern drug-like co-crystals, 13GK being CDK2 with a current inhibitor, and losing them pushes the set towards old structures with weak fragment ligands. mmCIF is now fetched and converted when the PDB file is gone.
+
+The receptor chain was taken as whichever chain appeared first in the file, and the ligand was then measured against it. A crystal with several protein copies often models the ligand in only one of them, so the ligand was repeatedly measured against a chain it was never bound to. That reads as an empty site. It affected 18 pairs, every one came out holo `clear`, and 15 of them had landed in the control arm, which is a quarter of it. The error could only ever produce clears, so it was inflating the arm that defines the null and would have made H1 easier to support. The ligand is now located first and the chain read off it.
+
+**Two kinds of pair that the rules admit and docking cannot represent.** Neither is excluded yet.
+
+*Bonded ligands.* 22 pairs have a holo ligand whose closest approach to the protein is under 2.0 Å, which is a bond rather than a contact: chloromethyl ketones, boronic acids, epoxides, penicillin acyl-enzymes, and sugars bonded to asparagine. Vina models non-covalent binding only. A further 17 pairs sit between 2.0 and 2.8 Å in strained contact. Requiring the holo verdict to be `clear` removes all 39.
+
+*Interface sites.* 37 of the 181 holo-clear pairs have a ligand with three or more atoms contacting a second protein chain. The clearest case is 1HII, HIV protease, where 33 ligand atoms touch one chain and 32 touch the other, because the active site lies on the dimer axis. Rule 1 asks for one protein entity, which a homodimer satisfies with two chains, so the rule did not do what it was written to do. Docking a single chain deletes half of such a site, and building multi-chain receptors instead would introduce a second difference between apo and holo wherever the two crystals hold different numbers of copies.
+
+Both of these are candidate explanations for the pilot's dead holo controls, which is still the open problem. Excluding both would leave 107 occluded pairs and 37 control pairs, against quotas of 25 and 12.
+
