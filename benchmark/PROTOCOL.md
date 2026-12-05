@@ -49,6 +49,8 @@ Both arms come out of the same draw under the same seven rules. Nothing is chose
 
 Target is 25 occluded pairs and at least 12 control pairs. The pilot is the first 3 pairs drawn.
 
+The stated slice admits far more pairs than that, so the stopping rule is fixed here, before any of them is docked. Pairs are taken in alphabetical order of accession, each is assigned to its arm by its apo verdict, and docking stops once both quotas are full. An arm that fills first stops taking pairs while the other continues. Any pair the rules admit but the quotas do not reach is listed in the results with its measurements and no docking result, so the set that was passed over is visible rather than discarded.
+
 ## Procedure, identical for both members of a pair
 
 1. Superpose the apo chain onto the holo chain on matched Ca atoms.
