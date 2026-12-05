@@ -16,6 +16,7 @@ import json
 import math
 import pathlib
 import sys
+import urllib.error
 import urllib.request
 
 import numpy as np
@@ -37,16 +38,38 @@ THREE_TO_ONE = {
 
 
 def download(pdb_id, cache):
-    """Fetch a PDB file, once."""
+    """Fetch a structure, once, as PDB.
+
+    The PDB stopped generating legacy PDB files for newer depositions,
+    so asking only for .pdb quietly skips them. That is not a neutral
+    gap: recent entries are where the modern drug-like co-crystals are,
+    and leaving them out biases the set towards old structures with
+    weak fragment ligands. When .pdb is gone, mmCIF is fetched and
+    converted instead.
+    """
     cache = pathlib.Path(cache)
     cache.mkdir(parents=True, exist_ok=True)
     path = cache / ("%s.pdb" % pdb_id.upper())
     if path.exists() and path.stat().st_size > 0:
         return str(path)
     url = "https://files.rcsb.org/download/%s.pdb" % pdb_id.upper()
-    with urllib.request.urlopen(url, timeout=120) as r:
-        data = r.read()
-    path.write_bytes(data)
+    try:
+        with urllib.request.urlopen(url, timeout=120) as r:
+            data = r.read()
+        path.write_bytes(data)
+        return str(path)
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+    import gemmi
+    cif = cache / ("%s.cif" % pdb_id.upper())
+    if cif.exists() == False or cif.stat().st_size == 0:
+        url = "https://files.rcsb.org/download/%s.cif" % pdb_id.upper()
+        with urllib.request.urlopen(url, timeout=120) as r:
+            cif.write_bytes(r.read())
+    structure = gemmi.read_structure(str(cif))
+    structure.setup_entities()
+    structure.write_pdb(str(path))
     return str(path)
 
 
