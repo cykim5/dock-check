@@ -111,7 +111,7 @@ def kabsch(mobile, fixed):
     return rotation, fc - (rotation @ mc), rmsd
 
 
-def superpose(apo_path, holo_path):
+def superpose(apo_path, holo_path, holo_chain=None):
     """Superpose holo onto apo by matching residue numbers.
 
     Structures of the same protein deposited by different groups almost
@@ -121,7 +121,7 @@ def superpose(apo_path, holo_path):
     whose matched residues disagree is dropped rather than forced.
     """
     apo_ca, apo_chain = ca_by_residue(apo_path)
-    holo_ca, holo_chain = ca_by_residue(holo_path)
+    holo_ca, holo_chain = ca_by_residue(holo_path, chain=holo_chain)
     shared = sorted(set(k[1] for k in apo_ca) & set(k[1] for k in holo_ca))
     if len(shared) < MIN_MATCHED_CA:
         return None, "only %d residue numbers in common" % len(shared)
@@ -169,20 +169,55 @@ def write_pdb(atoms, path):
                        a["xyz"][2], a["element"][:2]))
 
 
+def ligand_site(ligand, receptor_path):
+    """Which copy of the ligand to use, and which chain it is bound to.
+
+    The chain cannot be "whichever came first in the file". A crystal
+    with several protein copies may model the ligand in only one of
+    them, and measuring it against a different copy reads as an empty
+    site, which silently invents control pairs. So the ligand is
+    located first and the chain is read off it.
+    """
+    atoms = read_atoms_cached(receptor_path)
+    chains = {}
+    for atom in atoms:
+        chains.setdefault(atom["chain"], []).append(atom["xyz"])
+    for chain in list(chains):
+        chains[chain] = np.array(chains[chain], dtype=float)
+
+    copies = {}
+    for atom in ligand:
+        copies.setdefault((atom["chain"], atom["resseq"]), []).append(atom)
+
+    best = None
+    for key in sorted(copies):
+        pts = np.array([a["xyz"] for a in copies[key]], dtype=float)
+        for chain, protein in chains.items():
+            d = float(np.min(np.linalg.norm(
+                protein[:, None, :] - pts[None, :, :], axis=2)))
+            if best is None or d < best[2]:
+                best = (key, chain, d)
+    if best is None:
+        first = sorted(copies)[0]
+        return copies[first], None, None
+    return copies[best[0]], best[1], best[2]
+
+
+_atom_cache = {}
+
+
+def read_atoms_cached(path):
+    """read_atoms is called repeatedly per pair; the file does not change."""
+    if path not in _atom_cache:
+        _atom_cache[path] = rc.read_atoms(path)
+    return _atom_cache[path]
+
+
 def check(pair, cache, work):
     """Everything for one pair that does not involve docking."""
     out = dict(pair)
     apo_path = download(pair["apo"], cache)
     holo_path = download(pair["holo"], cache)
-
-    fit, why = superpose(apo_path, holo_path)
-    if fit is None:
-        out["kept"] = False
-        out["reason"] = why
-        return out
-    out["superposition"] = {"rmsd": round(fit["rmsd"], 3),
-                            "matched_ca": fit["matched"],
-                            "identity": round(fit["identity"], 4)}
 
     ligand = rc.read_atoms(holo_path, want_hetatm=True, resname=pair["ligand"])
     if len(ligand) == 0:
@@ -190,9 +225,25 @@ def check(pair, cache, work):
         out["reason"] = "ligand %s not found in %s" % (pair["ligand"], pair["holo"])
         return out
     # One copy only. A ligand present twice is two sites, and the second
-    # copy would drag the centroid into the space between them.
-    first = (ligand[0]["chain"], ligand[0]["resseq"])
-    ligand = [a for a in ligand if (a["chain"], a["resseq"]) == first]
+    # copy would drag the centroid into the space between them. Which
+    # copy, and which chain it is bound to, is decided by where the
+    # ligand actually sits rather than by file order.
+    ligand, holo_chain, contact = ligand_site(ligand, holo_path)
+    out["ligand_chain"] = ligand[0]["chain"]
+    out["holo_chain"] = holo_chain
+    out["holo_closest_protein_contact"] = (
+        None if contact is None else round(contact, 3))
+
+    fit, why = superpose(apo_path, holo_path, holo_chain=holo_chain)
+    if fit is None:
+        out["kept"] = False
+        out["reason"] = why
+        return out
+    out["superposition"] = {"rmsd": round(fit["rmsd"], 3),
+                            "matched_ca": fit["matched"],
+                            "identity": round(fit["identity"], 4),
+                            "apo_chain": fit["apo_chain"],
+                            "holo_chain": fit["holo_chain"]}
     out["ligand_atoms_modelled"] = len(ligand)
 
     work = pathlib.Path(work)
